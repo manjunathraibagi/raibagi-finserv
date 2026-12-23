@@ -1,0 +1,5 @@
+# Live GitHub Pages sitemap (update when you connect your custom domain)
+User-agent: *
+Allow: /
+
+Sitemap: https://manjunathraibagi.github.io/raibagi-finserv/sitemap.xml
