@@ -26,7 +26,7 @@
   <meta name="twitter:title" content="Raibagi Finserv — Mutual Fund &amp; Insurance Distributor" />
   <meta name="twitter:description" content="Build long-term wealth with Mutual Funds across leading AMCs and protect your family with comprehensive Insurance." />
 
-  <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9IiMwRjE3MkEiLz4KICA8cmVjdCB4PSIxNCIgeT0iMzQiIHdpZHRoPSI4IiBoZWlnaHQ9IjE2IiByeD0iMyIgZmlsbD0iIzM0RDM5OSIvPgogIDxyZWN0IHg9IjI4IiB5PSIyNSIgd2lkdGg9IjgiIGhlaWdodD0iMjUiIHJ4PSIzIiBmaWxsPSIjMTBCOTgxIi8+CiAgPHJlY3QgeD0iNDIiIHk9IjE0IiB3aWR0aD0iOCIgaGVpZ2h0PSIzNiIgcng9IjMiIGZpbGw9IiM2MzY2RjEiLz4KICA8cGF0aCBkPSJNMTYgMjhMMzAgMThMNDYgMTEiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIG9wYWNpdHk9IjAuOSIvPgogIDxjaXJjbGUgY3g9IjQ2IiBjeT0iMTEiIHI9IjMiIGZpbGw9IiNGRkZGRkYiLz4KPC9zdmc+Cg==" />
   <link rel="manifest" href="./manifest.webmanifest" />
 
   <!-- Typography -->
@@ -34,7 +34,2321 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="./assets/css/styles.css" />
+  <style>
+/* ==========================================================================
+   RAIBAGI FINSERV — MODERN FINTECH CLEAN DESIGN SYSTEM
+   Crisp white (#FFFFFF), soft slate (#F8FAFC), deep slate (#0F172A),
+   emerald (#059669 / #10B981), refined indigo (#4F46E5).
+   Zero external CSS frameworks — instant load, high Core Web Vitals.
+   ========================================================================== */
+
+:root {
+  --bg: #ffffff;
+  --bg-soft: #f8fafc;
+  --bg-tint: #f1f5f9;
+  --surface: #ffffff;
+  --surface-elevated: #ffffff;
+
+  --ink: #0f172a;
+  --ink-secondary: #334155;
+  --ink-muted: #64748b;
+  --ink-subtle: #94a3b8;
+
+  --emerald: #059669;
+  --emerald-bright: #10b981;
+  --emerald-dark: #047857;
+  --emerald-soft: #ecfdf5;
+  --emerald-border: #a7f3d0;
+
+  --indigo: #4f46e5;
+  --indigo-bright: #6366f1;
+  --indigo-soft: #eef2ff;
+  --indigo-border: #c7d2fe;
+
+  --amber-soft: #fffbeb;
+  --amber-ink: #b45309;
+  --amber-border: #fde68a;
+
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 4px 12px -2px rgba(15, 23, 42, 0.05), 0 1px 3px rgba(15, 23, 42, 0.03);
+  --shadow-md: 0 16px 40px -14px rgba(15, 23, 42, 0.1), 0 4px 12px -4px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 28px 64px -20px rgba(15, 23, 42, 0.16), 0 8px 20px -8px rgba(15, 23, 42, 0.06);
+  --shadow-emerald: 0 14px 32px -10px rgba(5, 150, 105, 0.36);
+
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --container: 1200px;
+  --nav-h: 74px;
+}
+
+/* Reset & Base */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-h) + 18px);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img, svg { display: block; max-width: 100%; }
+button, input, select, textarea { font-family: inherit; }
+a { color: inherit; text-decoration: none; }
+
+.tabular { font-variant-numeric: tabular-nums; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px;
+  padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+@media (max-width: 640px) {
+  .container { padding: 0 18px; }
+}
+
+/* Skip Link */
+.skip-link {
+  position: fixed;
+  top: -80px;
+  left: 16px;
+  z-index: 9999;
+  padding: 10px 16px;
+  background: var(--ink);
+  color: #fff;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  transition: top 0.2s var(--ease-out-expo);
+}
+.skip-link:focus { top: 16px; }
+
+/* Top Scroll Progress Indicator */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  background: linear-gradient(90deg, var(--emerald-bright), var(--emerald), var(--indigo-bright));
+  transform-origin: left center;
+  transform: scaleX(0);
+  z-index: 120;
+  pointer-events: none;
+}
+
+/* Typography helpers */
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  letter-spacing: -0.028em;
+  line-height: 1.12;
+  color: var(--ink);
+  margin: 0;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--emerald-dark);
+  background: var(--emerald-soft);
+  border: 1px solid var(--emerald-border);
+}
+
+.eyebrow-indigo {
+  color: var(--indigo);
+  background: var(--indigo-soft);
+  border-color: var(--indigo-border);
+}
+
+.eyebrow-slate {
+  color: var(--ink-secondary);
+  background: var(--bg-tint);
+  border-color: var(--border);
+}
+
+.pulse-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--emerald-bright);
+  position: relative;
+  flex-shrink: 0;
+}
+.pulse-dot::after {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  border: 2px solid var(--emerald-bright);
+  opacity: 0;
+  animation: pulseRing 2.2s ease-out infinite;
+}
+@keyframes pulseRing {
+  0% { transform: scale(0.75); opacity: 0.75; }
+  80%, 100% { transform: scale(1.9); opacity: 0; }
+}
+
+.section {
+  padding: 96px 0;
+  position: relative;
+}
+.section-soft {
+  background: var(--bg-soft);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.section-dark {
+  background: #0b1220;
+  color: #f8fafc;
+}
+
+@media (max-width: 768px) {
+  .section { padding: 68px 0; }
+}
+
+.section-header {
+  max-width: 680px;
+  margin-bottom: 48px;
+}
+.section-header.center {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+.section-header h2 {
+  font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+  font-weight: 800;
+  margin: 14px 0 14px;
+}
+.section-header p {
+  margin: 0;
+  font-size: 1.04rem;
+  color: var(--ink-muted);
+  line-height: 1.65;
+}
+.section-dark .section-header h2 { color: #ffffff; }
+.section-dark .section-header p { color: #94a3b8; }
+
+.gradient-text {
+  background: linear-gradient(115deg, var(--emerald-dark) 0%, var(--emerald-bright) 52%, var(--indigo) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 22px;
+  font-size: 0.94rem;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  cursor: pointer;
+  white-space: nowrap;
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.25s var(--ease-out-expo),
+    box-shadow 0.25s var(--ease-out-expo),
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+.btn:active { transform: scale(0.98); }
+.btn svg { width: 18px; height: 18px; flex-shrink: 0; }
+
+.btn-primary {
+  background: var(--emerald);
+  color: #ffffff;
+  box-shadow: var(--shadow-emerald);
+}
+.btn-primary::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, transparent 20%, rgba(255,255,255,0.22) 50%, transparent 80%);
+  transform: translateX(-110%);
+  transition: transform 0.65s var(--ease-out-expo);
+}
+.btn-primary:hover {
+  background: var(--emerald-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 18px 36px -12px rgba(5, 150, 105, 0.48);
+}
+.btn-primary:hover::after { transform: translateX(110%); }
+
+.btn-dark {
+  background: var(--ink);
+  color: #ffffff;
+  box-shadow: var(--shadow-sm);
+}
+.btn-dark:hover {
+  background: #1e293b;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-outline {
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-xs);
+}
+.btn-outline:hover {
+  border-color: var(--ink);
+  background: var(--bg-soft);
+  transform: translateY(-2px);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--ink-secondary);
+  padding: 10px 14px;
+}
+.btn-ghost:hover {
+  background: var(--bg-tint);
+  color: var(--ink);
+}
+
+.btn-sm { padding: 9px 15px; font-size: 0.85rem; border-radius: 11px; }
+.btn-lg { padding: 15px 26px; font-size: 0.98rem; border-radius: 14px; }
+.btn-full { width: 100%; }
+
+/* ==========================================================================
+   NAVBAR
+   ========================================================================== */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--nav-h);
+  z-index: 100;
+  transition:
+    background 0.3s var(--ease-out-expo),
+    border-color 0.3s var(--ease-out-expo),
+    box-shadow 0.3s var(--ease-out-expo);
+  border-bottom: 1px solid transparent;
+}
+.site-header.scrolled {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(14px) saturate(160%);
+  -webkit-backdrop-filter: blur(14px) saturate(160%);
+  border-bottom-color: rgba(226, 232, 240, 0.85);
+  box-shadow: 0 4px 20px -12px rgba(15, 23, 42, 0.12);
+}
+
+.nav-inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  flex-shrink: 0;
+}
+.brand-logo {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  flex-shrink: 0;
+  box-shadow: 0 8px 18px -8px rgba(15, 23, 42, 0.45);
+}
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+.brand-name {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.06rem;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+.brand-sub {
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: var(--emerald-dark);
+  letter-spacing: 0.015em;
+  margin-top: 2px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.nav-links a {
+  padding: 8px 13px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  border-radius: var(--radius-sm);
+  transition: color 0.18s ease, background 0.18s ease;
+}
+.nav-links a:hover, .nav-links a.active {
+  color: var(--ink);
+  background: var(--bg-tint);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.menu-toggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+@media (max-width: 960px) {
+  .nav-links, .nav-actions .btn { display: none; }
+  .menu-toggle { display: inline-flex; }
+}
+
+/* Mobile Drawer */
+.mobile-drawer {
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  pointer-events: none;
+  visibility: hidden;
+  transition: visibility 0.3s ease;
+}
+.mobile-drawer.open {
+  pointer-events: auto;
+  visibility: visible;
+}
+.drawer-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.38);
+  backdrop-filter: blur(4px);
+  opacity: 0;
+  transition: opacity 0.3s var(--ease-out-expo);
+}
+.mobile-drawer.open .drawer-backdrop { opacity: 1; }
+.drawer-panel {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(320px, 88vw);
+  background: var(--surface);
+  padding: 20px 22px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  transform: translateX(100%);
+  transition: transform 0.38s var(--ease-out-expo);
+  box-shadow: var(--shadow-lg);
+}
+.mobile-drawer.open .drawer-panel { transform: translateX(0); }
+.drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+.drawer-close {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg-soft);
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  color: var(--ink);
+}
+.drawer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.drawer-links a {
+  padding: 13px 14px;
+  border-radius: 12px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  transition: background 0.18s ease, color 0.18s ease;
+}
+.drawer-links a:hover { background: var(--bg-soft); color: var(--ink); }
+.drawer-foot { margin-top: auto; display: flex; flex-direction: column; gap: 10px; }
+.drawer-note {
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+  text-align: center;
+}
+
+/* ==========================================================================
+   HERO SECTION
+   ========================================================================== */
+.hero {
+  position: relative;
+  padding: calc(var(--nav-h) + 46px) 0 76px;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 60% 50% at 80% 10%, rgba(16, 185, 129, 0.09), transparent 70%),
+    radial-gradient(ellipse 48% 44% at 15% 20%, rgba(99, 102, 241, 0.07), transparent 72%),
+    linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.032) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.032) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 72% 65% at 50% 28%, #000 35%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 72% 65% at 50% 28%, #000 35%, transparent 100%);
+  pointer-events: none;
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 52px;
+  align-items: center;
+}
+
+@media (max-width: 980px) {
+  .hero { padding: calc(var(--nav-h) + 28px) 0 56px; }
+  .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+}
+
+.hero-copy h1 {
+  font-size: clamp(2.45rem, 5vw, 3.85rem);
+  font-weight: 800;
+  letter-spacing: -0.038em;
+  line-height: 1.06;
+  margin: 18px 0 20px;
+}
+
+.hero-subtitle {
+  font-size: clamp(1rem, 1.4vw, 1.12rem);
+  color: var(--ink-muted);
+  max-width: 540px;
+  margin: 0 0 28px;
+  line-height: 1.68;
+}
+.hero-subtitle strong { color: var(--ink); font-weight: 600; }
+
+.hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.hero-trust-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 24px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+}
+.trust-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+}
+.trust-item svg {
+  width: 17px;
+  height: 17px;
+  color: var(--emerald);
+  flex-shrink: 0;
+}
+
+/* Hero Stagger Entrance */
+.hero-anim {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: heroRise 0.85s var(--ease-out-expo) forwards;
+}
+.hero-anim.d1 { animation-delay: 0.06s; }
+.hero-anim.d2 { animation-delay: 0.16s; }
+.hero-anim.d3 { animation-delay: 0.26s; }
+.hero-anim.d4 { animation-delay: 0.36s; }
+.hero-anim.d5 { animation-delay: 0.22s; }
+@keyframes heroRise {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Hero Interactive Growth Card */
+.hero-visual {
+  position: relative;
+}
+
+.hero-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 26px;
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.45s var(--ease-out-expo), box-shadow 0.45s var(--ease-out-expo);
+}
+.hero-card::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--emerald-bright), var(--indigo-bright));
+}
+.hero-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.hero-card-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+}
+.live-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 0.72rem;
+  font-weight: 600;
+  background: var(--emerald-soft);
+  color: var(--emerald-dark);
+}
+
+.hero-output-label {
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  font-weight: 500;
+}
+.hero-output-value {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.2vw, 2.55rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  color: var(--ink);
+  line-height: 1.1;
+  margin: 4px 0 8px;
+}
+.hero-mini-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 14px 0 16px;
+}
+.mini-stat {
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+.mini-stat span {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  margin-bottom: 2px;
+}
+.mini-stat strong {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.mini-stat.gain strong { color: var(--emerald-dark); }
+
+.hero-chart-wrap {
+  height: 128px;
+  width: 100%;
+  margin: 6px 0 16px;
+}
+
+.hero-slider-box {
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px;
+}
+.hero-slider-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 0.84rem;
+}
+.hero-slider-top span { color: var(--ink-secondary); font-weight: 500; }
+.hero-slider-top strong { color: var(--emerald-dark); font-weight: 700; }
+
+.hero-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 14px;
+}
+.hero-card-foot small {
+  font-size: 0.71rem;
+  color: var(--ink-subtle);
+  line-height: 1.35;
+}
+
+/* Floating satellite chips */
+.float-chip {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 10px 14px;
+  box-shadow: var(--shadow-md);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink);
+  z-index: 3;
+  animation: gentleFloat 6s ease-in-out infinite;
+}
+.float-chip-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+}
+.float-chip-icon.emerald { background: var(--emerald-soft); color: var(--emerald); }
+.float-chip-icon.indigo { background: var(--indigo-soft); color: var(--indigo); }
+.float-chip small { display: block; font-size: 0.68rem; font-weight: 500; color: var(--ink-muted); }
+
+.float-chip.top-left {
+  top: -18px;
+  left: -26px;
+  animation-delay: 0s;
+}
+.float-chip.bottom-right {
+  bottom: 24px;
+  right: -20px;
+  animation-delay: -2.6s;
+}
+@keyframes gentleFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-7px); }
+}
+
+@media (max-width: 1120px) {
+  .float-chip.top-left { left: -6px; }
+  .float-chip.bottom-right { right: -6px; }
+}
+@media (max-width: 640px) {
+  .float-chip { display: none; }
+}
+
+/* Custom Range Slider */
+input[type="range"].fin-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(to right, var(--emerald) 0%, var(--emerald) var(--fill, 40%), #e2e8f0 var(--fill, 40%), #e2e8f0 100%);
+  outline: none;
+  cursor: pointer;
+}
+input[type="range"].fin-range.indigo {
+  background: linear-gradient(to right, var(--indigo) 0%, var(--indigo) var(--fill, 40%), #e2e8f0 var(--fill, 40%), #e2e8f0 100%);
+}
+input[type="range"].fin-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 3px solid var(--emerald);
+  box-shadow: 0 3px 10px rgba(5, 150, 105, 0.3);
+  transition: transform 0.16s var(--ease-spring), box-shadow 0.16s ease;
+}
+input[type="range"].fin-range.indigo::-webkit-slider-thumb {
+  border-color: var(--indigo);
+  box-shadow: 0 3px 10px rgba(79, 70, 229, 0.3);
+}
+input[type="range"].fin-range::-webkit-slider-thumb:hover {
+  transform: scale(1.16);
+}
+input[type="range"].fin-range::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 3px solid var(--emerald);
+  box-shadow: 0 3px 10px rgba(5, 150, 105, 0.3);
+  cursor: pointer;
+}
+
+/* ==========================================================================
+   PARTNER MARQUEE ECOSYSTEM
+   ========================================================================== */
+.ecosystem-strip {
+  padding: 46px 0;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+.ecosystem-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+.ecosystem-head p {
+  margin: 0;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.ecosystem-head p strong { color: var(--ink); }
+
+.marquee-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  position: relative;
+}
+.marquee-viewport {
+  overflow: hidden;
+  mask-image: linear-gradient(to right, transparent 0%, #000 7%, #000 93%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 7%, #000 93%, transparent 100%);
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 12px;
+  animation: marqueeLeft 46s linear infinite;
+}
+.marquee-track.reverse {
+  animation-name: marqueeRight;
+  animation-duration: 50s;
+}
+.marquee-viewport:hover .marquee-track {
+  animation-play-state: paused;
+}
+@keyframes marqueeLeft {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes marqueeRight {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+
+.partner-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  white-space: nowrap;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+.partner-pill:hover {
+  border-color: var(--emerald-border);
+  background: var(--emerald-soft);
+  color: var(--emerald-dark);
+}
+.partner-pill .dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--emerald-bright);
+  flex-shrink: 0;
+}
+.partner-pill.insurer .dot { background: var(--indigo-bright); }
+.partner-pill.insurer:hover {
+  border-color: var(--indigo-border);
+  background: var(--indigo-soft);
+  color: var(--indigo);
+}
+
+.ecosystem-note {
+  margin: 18px 0 0;
+  font-size: 0.76rem;
+  color: var(--ink-subtle);
+  text-align: center;
+}
+
+/* ==========================================================================
+   METRICS / BENTO PILLARS
+   ========================================================================== */
+.metrics-band {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 52px;
+}
+@media (max-width: 860px) {
+  .metrics-band { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  .metrics-band { grid-template-columns: 1fr; }
+}
+.metric-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px 24px;
+  box-shadow: var(--shadow-xs);
+  transition: transform 0.3s var(--ease-out-expo), box-shadow 0.3s var(--ease-out-expo), border-color 0.3s ease;
+}
+.metric-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--emerald-border);
+}
+.metric-value {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 2.8vw, 2.3rem);
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+.metric-value span { color: var(--emerald); }
+.metric-label {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  margin-top: 6px;
+}
+.metric-sub {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  margin-top: 3px;
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+@media (max-width: 760px) {
+  .pillars-grid { grid-template-columns: 1fr; }
+}
+.pillar-card {
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  transition: transform 0.3s var(--ease-out-expo), background 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.pillar-card:hover {
+  background: var(--surface);
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-md);
+}
+.icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  background: var(--emerald-soft);
+  color: var(--emerald-dark);
+  border: 1px solid var(--emerald-border);
+}
+.icon-box.indigo {
+  background: var(--indigo-soft);
+  color: var(--indigo);
+  border-color: var(--indigo-border);
+}
+.icon-box.slate {
+  background: var(--ink);
+  color: #ffffff;
+  border-color: var(--ink);
+}
+.icon-box svg { width: 22px; height: 22px; }
+.pillar-card h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.pillar-card p {
+  margin: 0;
+  font-size: 0.93rem;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   SOLUTIONS EXPLORER (MUTUAL FUNDS & INSURANCE)
+   ========================================================================== */
+.seg-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px;
+  background: var(--bg-tint);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  position: relative;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+.seg-tab-indicator {
+  position: absolute;
+  top: 5px;
+  bottom: 5px;
+  left: 5px;
+  border-radius: 11px;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  transition: transform 0.36s var(--ease-out-expo), width 0.36s var(--ease-out-expo);
+  pointer-events: none;
+  z-index: 0;
+}
+.seg-tab {
+  position: relative;
+  z-index: 1;
+  border: 0;
+  background: transparent;
+  padding: 10px 18px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  border-radius: 11px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.22s ease;
+  white-space: nowrap;
+}
+.seg-tab svg { width: 16px; height: 16px; }
+.seg-tab.active { color: var(--ink); }
+
+.solutions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  transition: opacity 0.25s ease, transform 0.3s var(--ease-out-expo);
+}
+.solutions-grid.switching {
+  opacity: 0;
+  transform: translateY(10px);
+}
+@media (max-width: 980px) {
+  .solutions-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .solutions-grid { grid-template-columns: 1fr; }
+}
+
+.sol-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-xs);
+  transition: transform 0.32s var(--ease-out-expo), box-shadow 0.32s var(--ease-out-expo), border-color 0.25s ease;
+}
+.sol-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--emerald-border);
+}
+.sol-card.insurance-card:hover {
+  border-color: var(--indigo-border);
+}
+.sol-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.sol-tag {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-soft);
+  color: var(--ink-muted);
+  border: 1px solid var(--border);
+}
+.sol-card h3 {
+  font-size: 1.16rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.sol-card p {
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  margin: 0 0 16px;
+  line-height: 1.6;
+}
+.sol-list {
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.sol-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.84rem;
+  color: var(--ink-secondary);
+}
+.sol-list li svg {
+  width: 15px;
+  height: 15px;
+  color: var(--emerald);
+  flex-shrink: 0;
+}
+.sol-card.insurance-card .sol-list li svg { color: var(--indigo); }
+.sol-action {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+.link-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  font-size: 0.87rem;
+  font-weight: 600;
+  color: var(--emerald-dark);
+  cursor: pointer;
+  transition: gap 0.22s var(--ease-out-expo), color 0.2s ease;
+}
+.link-cta:hover { gap: 10px; color: var(--emerald); }
+.insurance-card .link-cta { color: var(--indigo); }
+.insurance-card .link-cta:hover { color: var(--indigo-bright); }
+.link-cta svg { width: 15px; height: 15px; }
+
+/* ==========================================================================
+   INTERACTIVE FINANCIAL PLANNING LAB (CALCULATORS)
+   ========================================================================== */
+.calc-shell {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 28px;
+  box-shadow: var(--shadow-lg);
+}
+@media (max-width: 640px) {
+  .calc-shell { padding: 18px; border-radius: var(--radius-lg); }
+}
+
+.calc-tabs-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  margin-bottom: 28px;
+  padding-bottom: 4px;
+}
+.calc-tabs-wrap::-webkit-scrollbar { display: none; }
+.calc-tabs {
+  display: inline-flex;
+  min-width: max-content;
+  margin-bottom: 0;
+}
+
+.calc-panel {
+  display: none;
+  animation: panelFade 0.36s var(--ease-out-expo);
+}
+.calc-panel.active { display: block; }
+@keyframes panelFade {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.calc-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 32px;
+  align-items: start;
+}
+@media (max-width: 920px) {
+  .calc-grid { grid-template-columns: 1fr; gap: 26px; }
+}
+
+.calc-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.control-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.control-head label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+.control-value-pill {
+  font-family: var(--font-display);
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--emerald-dark);
+  background: var(--emerald-soft);
+  border: 1px solid var(--emerald-border);
+  padding: 4px 12px;
+  border-radius: 9px;
+  min-width: 82px;
+  text-align: right;
+}
+.control-value-pill.indigo {
+  color: var(--indigo);
+  background: var(--indigo-soft);
+  border-color: var(--indigo-border);
+}
+.control-scale {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.72rem;
+  color: var(--ink-subtle);
+}
+
+.preset-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chip-btn {
+  padding: 8px 13px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.chip-btn:hover { border-color: var(--ink-subtle); color: var(--ink); }
+.chip-btn.active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #ffffff;
+}
+.chip-btn.active-indigo {
+  background: var(--indigo);
+  border-color: var(--indigo);
+  color: #ffffff;
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.toggle-row span { font-size: 0.88rem; font-weight: 600; color: var(--ink-secondary); }
+.toggle-row small { display: block; font-size: 0.74rem; color: var(--ink-muted); font-weight: 400; }
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 44px;
+  height: 24px;
+  flex-shrink: 0;
+}
+.switch input { opacity: 0; width: 0; height: 0; }
+.switch-slider {
+  position: absolute;
+  inset: 0;
+  background: #cbd5e1;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+.switch-slider::before {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  left: 3px;
+  top: 3px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 2px 5px rgba(15, 23, 42, 0.18);
+  transition: transform 0.26s var(--ease-spring);
+}
+.switch input:checked + .switch-slider { background: var(--emerald); }
+.switch input:checked + .switch-slider::before { transform: translateX(20px); }
+
+/* Calculator Results Panel */
+.calc-results {
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.res-hero {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+.res-hero-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-muted);
+}
+.res-hero-val {
+  font-family: var(--font-display);
+  font-size: clamp(1.95rem, 3.2vw, 2.55rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  color: var(--ink);
+  line-height: 1.08;
+  margin-top: 4px;
+}
+.res-hero-val.emerald { color: var(--emerald-dark); }
+.res-hero-val.indigo { color: var(--indigo); }
+
+.res-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+@media (max-width: 480px) {
+  .res-stats-grid { grid-template-columns: 1fr; }
+}
+.res-stat {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  padding: 13px 15px;
+}
+.res-stat-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+  font-weight: 500;
+}
+.swatch { width: 9px; height: 9px; border-radius: 3px; flex-shrink: 0; }
+.swatch.invested { background: #6366f1; }
+.swatch.gains { background: #10b981; }
+.swatch.slate { background: #0f172a; }
+.res-stat-value {
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-top: 4px;
+}
+
+.bonus-callout {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 14px;
+  border-radius: 12px;
+  background: var(--emerald-soft);
+  border: 1px solid var(--emerald-border);
+  font-size: 0.84rem;
+  color: var(--emerald-dark);
+  font-weight: 500;
+}
+.bonus-callout.indigo {
+  background: var(--indigo-soft);
+  border-color: var(--indigo-border);
+  color: #3730a3;
+}
+.bonus-callout svg { width: 17px; height: 17px; flex-shrink: 0; }
+.bonus-callout strong { font-weight: 700; }
+
+/* Interactive SVG Area Chart */
+.chart-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px 12px 10px;
+  position: relative;
+}
+.chart-legend {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0 4px 8px;
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+}
+.legend-items { display: flex; gap: 14px; }
+.legend-item { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--ink-secondary); }
+.svg-chart { width: 100%; height: 210px; overflow: visible; touch-action: pan-y; }
+.chart-tooltip {
+  position: absolute;
+  pointer-events: none;
+  background: rgba(15, 23, 42, 0.96);
+  color: #ffffff;
+  border-radius: 11px;
+  padding: 9px 12px;
+  font-size: 0.75rem;
+  box-shadow: var(--shadow-md);
+  opacity: 0;
+  transform: translate(-50%, -105%);
+  transition: opacity 0.14s ease;
+  white-space: nowrap;
+  z-index: 10;
+}
+.chart-tooltip.visible { opacity: 1; }
+.chart-tooltip .tt-year { font-weight: 700; color: #34d399; margin-bottom: 3px; }
+.chart-tooltip div { display: flex; justify-content: space-between; gap: 14px; }
+
+/* Donut Chart (Goal Planner) */
+.goal-visual-row {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 20px;
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+}
+@media (max-width: 520px) {
+  .goal-visual-row { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+}
+.donut-wrap {
+  position: relative;
+  width: 148px;
+  height: 148px;
+}
+.donut-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  pointer-events: none;
+}
+.donut-center span { font-size: 0.68rem; color: var(--ink-muted); font-weight: 600; }
+.donut-center strong { font-family: var(--font-display); font-size: 1.05rem; color: var(--ink); }
+
+.calc-disclaimer {
+  font-size: 0.74rem;
+  color: var(--ink-subtle);
+  text-align: center;
+  margin-top: 18px;
+  line-height: 1.5;
+}
+
+/* Risk Profile Quiz */
+.quiz-wrap {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 28px;
+  align-items: start;
+}
+@media (max-width: 900px) {
+  .quiz-wrap { grid-template-columns: 1fr; }
+}
+.quiz-progress {
+  height: 6px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-tint);
+  overflow: hidden;
+  margin-bottom: 18px;
+}
+.quiz-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--emerald-bright), var(--indigo-bright));
+  border-radius: var(--radius-pill);
+  transition: width 0.45s var(--ease-out-expo);
+}
+.quiz-q {
+  margin-bottom: 20px;
+}
+.quiz-q h4 {
+  font-size: 0.96rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: var(--ink);
+}
+.quiz-opts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+@media (max-width: 560px) {
+  .quiz-opts { grid-template-columns: 1fr; }
+}
+.quiz-opt {
+  text-align: left;
+  padding: 11px 13px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--bg-soft);
+  color: var(--ink-secondary);
+  font-size: 0.84rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s var(--ease-out-expo);
+}
+.quiz-opt:hover { border-color: var(--emerald-border); background: #fff; }
+.quiz-opt.selected {
+  background: var(--emerald-soft);
+  border-color: var(--emerald);
+  color: var(--emerald-dark);
+  font-weight: 600;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.14);
+}
+
+.alloc-bars { display: flex; flex-direction: column; gap: 11px; }
+.alloc-bar-row label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  margin-bottom: 5px;
+}
+.alloc-track {
+  height: 10px;
+  border-radius: var(--radius-pill);
+  background: #e2e8f0;
+  overflow: hidden;
+}
+.alloc-fill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  transition: width 0.55s var(--ease-out-expo);
+}
+.alloc-fill.eq { background: var(--emerald); }
+.alloc-fill.dt { background: var(--indigo); }
+.alloc-fill.gl { background: #f59e0b; }
+
+/* Field inputs */
+.fin-input-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+@media (max-width: 520px) {
+  .fin-input-row { grid-template-columns: 1fr; }
+}
+.fin-field label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  margin-bottom: 6px;
+}
+.fin-input, .fin-select, .fin-textarea {
+  width: 100%;
+  padding: 11px 13px;
+  border: 1px solid var(--border-strong);
+  border-radius: 11px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 0.92rem;
+  outline: none;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.fin-input:focus, .fin-select:focus, .fin-textarea:focus {
+  border-color: var(--emerald);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.14);
+}
+.fin-textarea { resize: vertical; min-height: 82px; }
+
+/* ==========================================================================
+   PROCESS STEPS
+   ========================================================================== */
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  position: relative;
+}
+@media (max-width: 900px) { .steps-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .steps-grid { grid-template-columns: 1fr; } }
+
+.step-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 26px 22px;
+  position: relative;
+  transition: transform 0.3s var(--ease-out-expo), box-shadow 0.3s ease;
+}
+.step-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+.step-num {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  background: var(--ink);
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.9rem;
+  display: grid;
+  place-items: center;
+  margin-bottom: 16px;
+}
+.step-card:nth-child(4) .step-num { background: var(--emerald); }
+.step-card h3 { font-size: 1.06rem; font-weight: 700; margin-bottom: 8px; }
+.step-card p { margin: 0; font-size: 0.88rem; color: var(--ink-muted); line-height: 1.6; }
+
+/* ==========================================================================
+   ABOUT FOUNDER & SERVICE CITIES
+   ========================================================================== */
+.about-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 44px;
+  align-items: center;
+  box-shadow: var(--shadow-md);
+  margin-bottom: 34px;
+}
+@media (max-width: 900px) {
+  .about-card { grid-template-columns: 1fr; padding: 28px 22px; gap: 28px; }
+}
+
+.founder-visual {
+  position: relative;
+  aspect-ratio: 4 / 4.4;
+  border-radius: 22px;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(16, 185, 129, 0.25), transparent 55%),
+    radial-gradient(circle at 80% 80%, rgba(99, 102, 241, 0.28), transparent 55%),
+    linear-gradient(155deg, #0f172a 0%, #1e293b 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: #ffffff;
+  padding: 24px;
+  text-align: center;
+}
+.founder-visual img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.founder-monogram {
+  width: 92px;
+  height: 92px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(8px);
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  margin-bottom: 18px;
+}
+.founder-visual-name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.22rem;
+}
+.founder-visual-role {
+  font-size: 0.78rem;
+  color: #cbd5e1;
+  margin-top: 4px;
+  max-width: 220px;
+}
+.founder-badge-bottom {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  right: 14px;
+  background: rgba(15, 23, 42, 0.78);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+  padding: 8px 12px;
+  font-size: 0.72rem;
+  color: #a7f3d0;
+  font-weight: 600;
+  text-align: center;
+}
+
+.about-body h3 {
+  font-size: clamp(1.6rem, 2.8vw, 2.2rem);
+  font-weight: 800;
+  margin: 12px 0 6px;
+}
+.about-role {
+  font-size: 0.94rem;
+  color: var(--emerald-dark);
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+.about-body p {
+  font-size: 0.97rem;
+  color: var(--ink-muted);
+  margin: 0 0 20px;
+  line-height: 1.72;
+}
+.about-checks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 18px;
+  margin-bottom: 22px;
+}
+@media (max-width: 600px) { .about-checks { grid-template-columns: 1fr; } }
+.about-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+}
+.about-check svg { width: 17px; height: 17px; color: var(--emerald); flex-shrink: 0; margin-top: 2px; }
+
+.cred-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+}
+.cred-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border-radius: 10px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+.cred-chip strong { color: var(--ink); }
+
+/* Cities Grid */
+.cities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+@media (max-width: 880px) { .cities-grid { grid-template-columns: 1fr; } }
+.city-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.3s var(--ease-out-expo), box-shadow 0.3s ease, border-color 0.25s ease;
+}
+.city-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--emerald-border);
+}
+.city-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.city-card h3 { font-size: 1.15rem; font-weight: 700; }
+.city-region { font-size: 0.8rem; color: var(--emerald-dark); font-weight: 600; }
+.city-card p { margin: 0; font-size: 0.89rem; color: var(--ink-muted); line-height: 1.6; }
+.city-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.city-tag {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 4px 9px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-soft);
+  color: var(--ink-secondary);
+  border: 1px solid var(--border);
+}
+.city-addr {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+}
+.city-addr svg { width: 15px; height: 15px; color: var(--emerald); flex-shrink: 0; }
+
+/* ==========================================================================
+   FAQ ACCORDION
+   ========================================================================== */
+.faq-list {
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.faq-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.faq-item.open {
+  border-color: var(--emerald-border);
+  box-shadow: var(--shadow-sm);
+}
+.faq-btn {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  padding: 20px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  text-align: left;
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.faq-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  transition: transform 0.3s var(--ease-out-expo), background 0.2s ease, color 0.2s ease;
+}
+.faq-item.open .faq-icon {
+  transform: rotate(45deg);
+  background: var(--emerald-soft);
+  border-color: var(--emerald-border);
+  color: var(--emerald-dark);
+}
+.faq-answer-wrap {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.34s var(--ease-out-expo);
+}
+.faq-item.open .faq-answer-wrap { grid-template-rows: 1fr; }
+.faq-answer-inner { overflow: hidden; }
+.faq-answer {
+  padding: 0 22px 20px;
+  font-size: 0.93rem;
+  color: var(--ink-muted);
+  line-height: 1.68;
+  margin: 0;
+}
+
+/* ==========================================================================
+   CONTACT / LEAD CAPTURE SECTION
+   ========================================================================== */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 44px;
+  align-items: start;
+}
+@media (max-width: 920px) {
+  .contact-grid { grid-template-columns: 1fr; gap: 30px; }
+}
+.contact-dark-points {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 28px 0;
+}
+.contact-point {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+.contact-point-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: rgba(16, 185, 129, 0.16);
+  color: #34d399;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.contact-point strong { display: block; color: #ffffff; font-size: 0.94rem; }
+.contact-point span { color: #94a3b8; font-size: 0.85rem; }
+
+.lead-form-card {
+  background: #ffffff;
+  color: var(--ink);
+  border-radius: var(--radius-xl);
+  padding: 32px;
+  box-shadow: 0 30px 80px -24px rgba(0, 0, 0, 0.45);
+}
+@media (max-width: 600px) { .lead-form-card { padding: 22px 18px; } }
+.lead-form-card h3 { font-size: 1.38rem; font-weight: 800; margin-bottom: 4px; }
+.lead-form-card > p { font-size: 0.88rem; color: var(--ink-muted); margin: 0 0 22px; }
+
+.lead-form { display: flex; flex-direction: column; gap: 15px; }
+
+.interest-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.interest-pill {
+  position: relative;
+}
+.interest-pill input { position: absolute; opacity: 0; pointer-events: none; }
+.interest-pill label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+.interest-pill input:checked + label {
+  background: var(--emerald-soft);
+  border-color: var(--emerald);
+  color: var(--emerald-dark);
+}
+.form-error {
+  font-size: 0.8rem;
+  color: #dc2626;
+  font-weight: 500;
+  display: none;
+}
+.form-error.show { display: block; }
+.form-note {
+  font-size: 0.74rem;
+  color: var(--ink-subtle);
+  text-align: center;
+  margin: 4px 0 0;
+}
+
+/* ==========================================================================
+   FOOTER & COMPLIANCE
+   ========================================================================== */
+.site-footer {
+  background: #070d18;
+  color: #94a3b8;
+  padding: 64px 0 32px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.1fr;
+  gap: 36px;
+  padding-bottom: 42px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+@media (max-width: 900px) {
+  .footer-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .footer-grid { grid-template-columns: 1fr; }
+}
+.footer-brand .brand-name { color: #ffffff; }
+.footer-brand .brand-sub { color: #34d399; }
+.footer-brand p {
+  font-size: 0.88rem;
+  margin: 14px 0 18px;
+  line-height: 1.65;
+  max-width: 310px;
+}
+.footer-col h4 {
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+  letter-spacing: 0.01em;
+}
+.footer-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.footer-links a, .footer-links button {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  color: #94a3b8;
+  font-size: 0.86rem;
+  text-align: left;
+  cursor: pointer;
+  transition: color 0.18s ease;
+}
+.footer-links a:hover, .footer-links button:hover { color: #34d399; }
+
+.compliance-box {
+  margin: 28px 0 24px;
+  padding: 20px 22px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  font-size: 0.78rem;
+  line-height: 1.68;
+  color: #94a3b8;
+}
+.compliance-box strong { color: #e2e8f0; }
+.compliance-ids {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  color: #a7f3d0;
+  font-weight: 600;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.8rem;
+  color: #64748b;
+}
+
+/* ==========================================================================
+   FLOATING WHATSAPP BUTTON
+   ========================================================================== */
+.wa-fab {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 95;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 18px;
+  border-radius: var(--radius-pill);
+  background: #16a34a;
+  color: #ffffff;
+  border: 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 14px 32px -8px rgba(22, 163, 74, 0.55);
+  transition: transform 0.28s var(--ease-spring), box-shadow 0.28s ease, background 0.2s ease;
+}
+.wa-fab:hover {
+  background: #15803d;
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 20px 40px -10px rgba(22, 163, 74, 0.65);
+}
+.wa-fab svg { width: 21px; height: 21px; flex-shrink: 0; }
+@media (max-width: 560px) {
+  .wa-fab { right: 16px; bottom: 16px; padding: 14px; }
+  .wa-fab span { display: none; }
+}
+
+/* ==========================================================================
+   MODALS (PARTNER DIRECTORY & WHATSAPP PREVIEW)
+   ========================================================================== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.26s ease;
+}
+.modal-overlay.open { opacity: 1; pointer-events: auto; }
+.modal-card {
+  width: 100%;
+  max-width: 780px;
+  max-height: 86vh;
+  background: var(--surface);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transform: translateY(18px) scale(0.97);
+  transition: transform 0.34s var(--ease-out-expo);
+}
+.modal-overlay.open .modal-card { transform: translateY(0) scale(1); }
+.modal-card.narrow { max-width: 520px; }
+
+.modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border);
+}
+.modal-head h3 { font-size: 1.22rem; font-weight: 800; }
+.modal-head p { margin: 2px 0 0; font-size: 0.82rem; color: var(--ink-muted); }
+
+.modal-body {
+  padding: 20px 24px 24px;
+  overflow-y: auto;
+}
+.dir-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+  align-items: center;
+}
+.dir-toolbar .fin-input { flex: 1; min-width: 200px; }
+.dir-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+@media (max-width: 700px) { .dir-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 440px) { .dir-grid { grid-template-columns: 1fr; } }
+
+.dir-item {
+  border: 1px solid var(--border);
+  background: var(--bg-soft);
+  border-radius: 12px;
+  padding: 12px 13px;
+}
+.dir-item strong { display: block; font-size: 0.86rem; color: var(--ink); }
+.dir-item span { display: block; font-size: 0.72rem; color: var(--ink-muted); margin-top: 2px; }
+.dir-badge {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 0.66rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: var(--radius-pill);
+  background: var(--emerald-soft);
+  color: var(--emerald-dark);
+}
+.dir-badge.ins { background: var(--indigo-soft); color: var(--indigo); }
+
+.preview-msg {
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--ink);
+  white-space: pre-wrap;
+  margin: 14px 0 18px;
+}
+.preview-note {
+  background: var(--amber-soft);
+  border: 1px solid var(--amber-border);
+  color: var(--amber-ink);
+  border-radius: 11px;
+  padding: 10px 13px;
+  font-size: 0.79rem;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+.preview-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.preview-actions .btn { flex: 1; min-width: 150px; }
+
+/* Scroll Reveal Animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.72s var(--ease-out-expo), transform 0.72s var(--ease-out-expo);
+}
+.reveal.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-delay-1 { transition-delay: 0.08s; }
+.reveal-delay-2 { transition-delay: 0.16s; }
+.reveal-delay-3 { transition-delay: 0.24s; }
+
+/* Toast Notification */
+.toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translate(-50%, 24px);
+  background: var(--ink);
+  color: #ffffff;
+  padding: 11px 18px;
+  border-radius: var(--radius-pill);
+  font-size: 0.85rem;
+  font-weight: 600;
+  box-shadow: var(--shadow-lg);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 300;
+  transition: opacity 0.25s ease, transform 0.3s var(--ease-out-expo);
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+/* Reduced Motion Respect */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal, .hero-anim { opacity: 1 !important; transform: none !important; }
+  .marquee-track { animation: none !important; }
+}
+
+</style>
 
   <!-- Structured Data (JSON-LD) for Local & Rich Search Results -->
   <script type="application/ld+json">
@@ -130,7 +2444,7 @@
   <header id="site-header" class="site-header">
     <div class="container nav-inner">
       <a href="#top" class="brand-mark" aria-label="Raibagi Finserv Home">
-        <img src="./assets/img/favicon.svg" alt="Raibagi Finserv emblem" class="brand-logo" width="38" height="38" />
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9IiMwRjE3MkEiLz4KICA8cmVjdCB4PSIxNCIgeT0iMzQiIHdpZHRoPSI4IiBoZWlnaHQ9IjE2IiByeD0iMyIgZmlsbD0iIzM0RDM5OSIvPgogIDxyZWN0IHg9IjI4IiB5PSIyNSIgd2lkdGg9IjgiIGhlaWdodD0iMjUiIHJ4PSIzIiBmaWxsPSIjMTBCOTgxIi8+CiAgPHJlY3QgeD0iNDIiIHk9IjE0IiB3aWR0aD0iOCIgaGVpZ2h0PSIzNiIgcng9IjMiIGZpbGw9IiM2MzY2RjEiLz4KICA8cGF0aCBkPSJNMTYgMjhMMzAgMThMNDYgMTEiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIG9wYWNpdHk9IjAuOSIvPgogIDxjaXJjbGUgY3g9IjQ2IiBjeT0iMTEiIHI9IjMiIGZpbGw9IiNGRkZGRkYiLz4KPC9zdmc+Cg==" alt="Raibagi Finserv emblem" class="brand-logo" width="38" height="38" />
         <span class="brand-text">
           <span class="brand-name" data-brand-name>Raibagi Finserv</span>
           <span class="brand-sub" data-brand-tagline>AMFI-Registered Mutual Fund Distributor</span>
@@ -163,7 +2477,7 @@
     <div class="drawer-panel" role="dialog" aria-label="Mobile menu">
       <div class="drawer-head">
         <span class="brand-mark">
-          <img src="./assets/img/favicon.svg" alt="" class="brand-logo" width="34" height="34" />
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9IiMwRjE3MkEiLz4KICA8cmVjdCB4PSIxNCIgeT0iMzQiIHdpZHRoPSI4IiBoZWlnaHQ9IjE2IiByeD0iMyIgZmlsbD0iIzM0RDM5OSIvPgogIDxyZWN0IHg9IjI4IiB5PSIyNSIgd2lkdGg9IjgiIGhlaWdodD0iMjUiIHJ4PSIzIiBmaWxsPSIjMTBCOTgxIi8+CiAgPHJlY3QgeD0iNDIiIHk9IjE0IiB3aWR0aD0iOCIgaGVpZ2h0PSIzNiIgcng9IjMiIGZpbGw9IiM2MzY2RjEiLz4KICA8cGF0aCBkPSJNMTYgMjhMMzAgMThMNDYgMTEiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIG9wYWNpdHk9IjAuOSIvPgogIDxjaXJjbGUgY3g9IjQ2IiBjeT0iMTEiIHI9IjMiIGZpbGw9IiNGRkZGRkYiLz4KPC9zdmc+Cg==" alt="" class="brand-logo" width="34" height="34" />
           <span class="brand-text">
             <span class="brand-name" data-brand-name>Raibagi Finserv</span>
             <span class="brand-sub">Mutual Funds &amp; Insurance</span>
@@ -970,7 +3284,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <div class="brand-mark">
-            <img src="./assets/img/favicon.svg" alt="Raibagi Finserv logo" class="brand-logo" width="38" height="38" />
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9IiMwRjE3MkEiLz4KICA8cmVjdCB4PSIxNCIgeT0iMzQiIHdpZHRoPSI4IiBoZWlnaHQ9IjE2IiByeD0iMyIgZmlsbD0iIzM0RDM5OSIvPgogIDxyZWN0IHg9IjI4IiB5PSIyNSIgd2lkdGg9IjgiIGhlaWdodD0iMjUiIHJ4PSIzIiBmaWxsPSIjMTBCOTgxIi8+CiAgPHJlY3QgeD0iNDIiIHk9IjE0IiB3aWR0aD0iOCIgaGVpZ2h0PSIzNiIgcng9IjMiIGZpbGw9IiM2MzY2RjEiLz4KICA8cGF0aCBkPSJNMTYgMjhMMzAgMThMNDYgMTEiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIG9wYWNpdHk9IjAuOSIvPgogIDxjaXJjbGUgY3g9IjQ2IiBjeT0iMTEiIHI9IjMiIGZpbGw9IiNGRkZGRkYiLz4KPC9zdmc+Cg==" alt="Raibagi Finserv logo" class="brand-logo" width="38" height="38" />
             <span class="brand-text">
               <span class="brand-name" data-brand-name>Raibagi Finserv</span>
               <span class="brand-sub" data-brand-tagline>AMFI-Registered Mutual Fund Distributor</span>
@@ -1075,7 +3389,7 @@
       </div>
       <div class="modal-body">
         <div class="preview-note">
-          <strong>Setup Note:</strong> Placeholder WhatsApp number is active. Once you update <code>whatsappNumber</code> and set <code>isPlaceholder: false</code> in <code>assets/js/config.js</code>, clicking any button opens WhatsApp directly to your phone.
+          <strong>Setup Note:</strong> Placeholder WhatsApp number is active. Once you update <code>whatsappNumber</code> and set <code>isPlaceholder: false</code> in <code>SITE_CONFIG</code> in this file, clicking any button opens WhatsApp directly to your phone.
         </div>
         <div id="lp-msg-box" class="preview-msg"></div>
         <div class="preview-actions">
@@ -1086,8 +3400,1497 @@
     </div>
   </div>
 
-  <script src="./assets/js/config.js"></script>
-  <script src="./assets/js/calculators.js"></script>
-  <script src="./assets/js/main.js"></script>
+<script>
+/**
+ * ============================================================================
+ *  RAIBAGI FINSERV — SINGLE SOURCE OF TRUTH CONFIGURATION
+ * ============================================================================
+ *  Edit this ONE file whenever you want to update:
+ *   - Firm name, tagline, or domain
+ *   - Your WhatsApp number, phone, email, or office addresses
+ *   - Your AMFI ARN, EUIN, and IRDAI / PoSP license numbers
+ *   - Your profile photo (drop image in assets/img/ and set founderPhoto)
+ *
+ *  No build step required — just save, commit, and push to GitHub Pages!
+ * ============================================================================
+ */
+
+window.SITE_CONFIG = {
+  brand: {
+    name: "Raibagi Finserv",
+    shortName: "RF",
+    /** Mandatory AMFI tagline — keep clearly visible next to firm name */
+    mandatoryTagline: "AMFI-Registered Mutual Fund Distributor",
+    secondaryTagline: "Life, Health & General Insurance Distribution",
+    headlineTagline: "Clarity for your wealth. Protection for your family.",
+    domain: "https://manjunathraibagi.github.io/raibagi-finserv",
+    yearFounded: "2026"
+  },
+
+  founder: {
+    name: "Manjunath Raibagi",
+    role: "Founder & Mutual Fund / Insurance Distributor",
+    initials: "MR",
+    /** Add a real portrait like "./assets/img/manjunath.jpg" when ready */
+    photoUrl: "",
+    bio: "Helping families, salaried professionals, and business owners across Bangalore, Hubli, and Gajendragad build disciplined long-term investments through Mutual Funds and protect what they earn with comprehensive Insurance.",
+    story: "Starting a financial journey should feel calm, clear, and personal — never like deciphering jargon or being locked into a single brand. At Raibagi Finserv, you get direct access to schemes from leading Mutual Fund AMCs and policies across India's top insurers, backed by honest conversations, paperless onboarding, and real human support when it matters most — especially during insurance claims.",
+    highlights: [
+      "Direct, personal guidance from Manjunath Raibagi",
+      "Access to leading AMCs & insurers — no single-company bias",
+      "Serving Bangalore, Hubli & Gajendragad + Online Pan-India",
+      "Paperless onboarding, periodic reviews & claim-assistance support"
+    ]
+  },
+
+  /**
+   * --------------------------------------------------------------------------
+   *  CONTACT & WHATSAPP (PLACEHOLDERS — UPDATE WHEN READY)
+   * --------------------------------------------------------------------------
+   *  whatsappNumber format: country code + 10 digits, NO '+' or spaces.
+   *  Example for +91 98765 43210  ->  "919876543210"
+   *  Set isPlaceholder: false once you enter your real WhatsApp number.
+   */
+  contact: {
+    isPlaceholder: true,
+    whatsappNumber: "919999999999",
+    phoneDisplay: "+91 XXXXX XXXXX",
+    email: "hello@raibagifinserv.in",
+    hours: "Mon – Sat · 9:30 AM – 7:00 PM IST",
+    social: {
+      linkedin: "",
+      instagram: "",
+      youtube: ""
+    }
+  },
+
+  /**
+   * --------------------------------------------------------------------------
+   *  REGULATORY CREDENTIALS (PLACEHOLDERS — UPDATE ONCE ISSUED)
+   * --------------------------------------------------------------------------
+   */
+  compliance: {
+    isPending: true,
+    arn: "ARN-XXXXXX (Pending)",
+    euin: "E-XXXXXX (Pending)",
+    irdaiCode: "IRDAI / PoSP Code (Pending)",
+    validityNote: "Registration details will be published here upon issuance."
+  },
+
+  /**
+   * --------------------------------------------------------------------------
+   *  SERVICE LOCATIONS
+   * --------------------------------------------------------------------------
+   */
+  locations: [
+    {
+      id: "bangalore",
+      name: "Bengaluru (Bangalore)",
+      region: "Urban Hub · Karnataka",
+      badge: "Metro",
+      description: "Goal-based SIP planning, tax-saving ELSS, term life, and family health cover for IT professionals, startup teams, and young families.",
+      address: "Meeting by appointment · HSR / Indiranagar / Online",
+      focus: ["Salaried Professionals", "Startup Teams", "Young Families"]
+    },
+    {
+      id: "hubli",
+      name: "Hubballi–Dharwad (Hubli)",
+      region: "Commercial Hub · North Karnataka",
+      badge: "Tier-2",
+      description: "Long-term corpus building, business-owner protection, commercial & motor insurance, and structured family portfolio reviews.",
+      address: "In-person & video consultations · Hubballi",
+      focus: ["Business Owners", "Doctors & Pros", "Families"]
+    },
+    {
+      id: "gajendragad",
+      name: "Gajendragad",
+      region: "Local Roots · Gadag District",
+      badge: "Home Base",
+      description: "Trusted face-to-face support for first-time Mutual Fund investors, children's education goals, health, motor, and crop/home protection.",
+      address: "Personal meetings by appointment · Gajendragad",
+      focus: ["First-Time Investors", "Agri & Rural Families", "Local Merchants"]
+    }
+  ],
+
+  /**
+   * --------------------------------------------------------------------------
+   *  PARTNER ECOSYSTEM — ALL LEADING AMCs & INSURERS (REPRESENTATIVE LIST)
+   * --------------------------------------------------------------------------
+   */
+  partners: {
+    amcs: [
+      { name: "SBI Mutual Fund", category: "AMC", tag: "Equity · Debt · Hybrid" },
+      { name: "HDFC Mutual Fund", category: "AMC", tag: "Equity · Debt · Hybrid" },
+      { name: "ICICI Prudential MF", category: "AMC", tag: "Multi-Asset · Equity" },
+      { name: "Nippon India MF", category: "AMC", tag: "Equity · ETF · Debt" },
+      { name: "Kotak Mahindra MF", category: "AMC", tag: "Flexi Cap · Debt" },
+      { name: "Axis Mutual Fund", category: "AMC", tag: "Growth · ELSS" },
+      { name: "Mirae Asset MF", category: "AMC", tag: "Large Cap · Hybrid" },
+      { name: "Aditya Birla Sun Life MF", category: "AMC", tag: "Equity · Retirement" },
+      { name: "UTI Mutual Fund", category: "AMC", tag: "Index · Equity · Debt" },
+      { name: "DSP Mutual Fund", category: "AMC", tag: "Mid Cap · Quant" },
+      { name: "Parag Parikh MF (PPFAS)", category: "AMC", tag: "Flexi Cap · Value" },
+      { name: "Tata Mutual Fund", category: "AMC", tag: "Equity · Sectoral" },
+      { name: "Motilal Oswal MF", category: "AMC", tag: "Index · Midcap" },
+      { name: "Quant Mutual Fund", category: "AMC", tag: "Active Equity" },
+      { name: "Franklin Templeton MF", category: "AMC", tag: "Diversified · Debt" },
+      { name: "Canara Robeco MF", category: "AMC", tag: "Bluechip · ELSS" },
+      { name: "Edelweiss Mutual Fund", category: "AMC", tag: "Equity · Bharat Bond" },
+      { name: "Bandhan Mutual Fund", category: "AMC", tag: "Equity · Fixed Income" },
+      { name: "HSBC Mutual Fund", category: "AMC", tag: "Global · Equity" },
+      { name: "Invesco India MF", category: "AMC", tag: "Contra · Midcap" },
+      { name: "Sundaram Mutual Fund", category: "AMC", tag: "Mid & Small Cap" },
+      { name: "WhiteOak Capital MF", category: "AMC", tag: "Flexi Cap · Active" },
+      { name: "Mahindra Manulife MF", category: "AMC", tag: "Equity · Hybrid" },
+      { name: "PGIM India MF", category: "AMC", tag: "Equity · Global" },
+      { name: "Groww Mutual Fund", category: "AMC", tag: "Index · Equity" },
+      { name: "Zerodha Fund House", category: "AMC", tag: "Passive · Index" },
+      { name: "Bajaj Finserv MF", category: "AMC", tag: "Equity · Liquid" },
+      { name: "Helios Mutual Fund", category: "AMC", tag: "Flexi Cap · Balanced" }
+    ],
+    lifeInsurers: [
+      { name: "LIC of India", category: "Life Insurance", tag: "Term · Savings · Pension" },
+      { name: "HDFC Life", category: "Life Insurance", tag: "Term · Annuity · Child" },
+      { name: "ICICI Prudential Life", category: "Life Insurance", tag: "Term · Retirement" },
+      { name: "SBI Life Insurance", category: "Life Insurance", tag: "Protection · Savings" },
+      { name: "Axis Max Life", category: "Life Insurance", tag: "Term · Wealth Plans" },
+      { name: "Tata AIA Life", category: "Life Insurance", tag: "Term · Income Plans" },
+      { name: "Bajaj Allianz Life", category: "Life Insurance", tag: "Term · Child Goals" },
+      { name: "Kotak Mahindra Life", category: "Life Insurance", tag: "Term · Guaranteed" },
+      { name: "Aditya Birla Sun Life Ins.", category: "Life Insurance", tag: "Life · Retirement" },
+      { name: "PNB MetLife", category: "Life Insurance", tag: "Term · Family Plans" },
+      { name: "Canara HSBC Life", category: "Life Insurance", tag: "Term · Savings" }
+    ],
+    healthGeneralInsurers: [
+      { name: "Star Health", category: "Health Insurance", tag: "Family Floater · Senior" },
+      { name: "HDFC ERGO", category: "Health & General", tag: "Health · Motor · Home" },
+      { name: "ICICI Lombard", category: "Health & General", tag: "Health · Motor · Travel" },
+      { name: "Niva Bupa", category: "Health Insurance", tag: "Health · Super Top-Up" },
+      { name: "Care Health Insurance", category: "Health Insurance", tag: "Family · Critical Illness" },
+      { name: "Bajaj Allianz General", category: "General Insurance", tag: "Motor · Health · Home" },
+      { name: "Tata AIG General", category: "General Insurance", tag: "Motor · Health · Travel" },
+      { name: "New India Assurance", category: "General Insurance", tag: "Health · Motor · Fire" },
+      { name: "Digit Insurance", category: "General Insurance", tag: "Motor · Health · Travel" },
+      { name: "Acko General Insurance", category: "General Insurance", tag: "Motor · Health" },
+      { name: "Cholamandalam MS", category: "General Insurance", tag: "Motor · Health · Commercial" },
+      { name: "SBI General Insurance", category: "General Insurance", tag: "Health · Home · Motor" },
+      { name: "Reliance General", category: "General Insurance", tag: "Motor · Health · Travel" },
+      { name: "United India Insurance", category: "General Insurance", tag: "Health · Motor · Rural" }
+    ]
+  },
+
+  /**
+   * --------------------------------------------------------------------------
+   *  MUTUAL FUND & INSURANCE SOLUTIONS CATALOG
+   * --------------------------------------------------------------------------
+   */
+  solutions: {
+    mutualFunds: [
+      {
+        title: "SIP & Step-Up SIP",
+        category: "Wealth Building",
+        icon: "trending-up",
+        description: "Build long-term wealth through disciplined monthly investing starting from ₹500 — with annual step-ups aligned to your income growth.",
+        highlights: ["Rupee-cost averaging", "Flexible pause or modify", "All leading equity & hybrid funds"]
+      },
+      {
+        title: "Lumpsum Investing",
+        category: "Surplus Capital",
+        icon: "layers",
+        description: "Deploy bonuses, business profits, maturity proceeds, or property gains thoughtfully via direct lumpsum or Systematic Transfer Plans (STP).",
+        highlights: ["STP to manage market timing", "Equity, Debt & Arbitrage options", "Multi-AMC diversification"]
+      },
+      {
+        title: "ELSS Tax-Saving Funds",
+        category: "Tax Planning (Old Regime)",
+        icon: "percent",
+        description: "Equity Linked Savings Schemes with the shortest 3-year lock-in among Section 80C instruments, combining tax benefits with long-term equity growth.",
+        highlights: ["Eligible up to ₹1.5L u/s 80C", "3-year lock-in period", "Invest via SIP or lumpsum"]
+      },
+      {
+        title: "Goal-Based Investing",
+        category: "Life Milestones",
+        icon: "target",
+        description: "Dedicated portfolios mapped to clear milestones — children's higher education, wedding, dream home down payment, or early financial independence.",
+        highlights: ["Inflation-adjusted targets", "Risk tapering near goal date", "Annual progress check-ins"]
+      },
+      {
+        title: "SWP & Retirement Income",
+        category: "Regular Cashflow",
+        icon: "wallet",
+        description: "Create structured monthly cashflow from your accumulated corpus using Systematic Withdrawal Plans designed for post-retirement comfort.",
+        highlights: ["Flexible monthly payout", "Corpus stays invested", "Tax-efficient structure vs FD interest"]
+      },
+      {
+        title: "Liquid, Debt & Emergency Funds",
+        category: "Stability & Safety Net",
+        icon: "shield-check",
+        description: "Park 6–12 months of emergency reserves or short-term business funds with quick liquidity and lower volatility compared to pure equity.",
+        highlights: ["Liquid, Overnight & Arbitrage", "Short-duration & Gilt categories", "No long lock-in periods"]
+      }
+    ],
+    insurance: [
+      {
+        title: "Term Life Insurance",
+        category: "Life Protection",
+        icon: "shield",
+        description: "High life cover at affordable premiums to ensure your family's lifestyle, loans, and children's dreams remain protected even in your absence.",
+        highlights: ["₹50L to ₹5 Cr+ cover options", "Critical illness & waiver riders", "Claim-settlement comparison"]
+      },
+      {
+        title: "Family Health & Mediclaim",
+        category: "Health Protection",
+        icon: "heart-pulse",
+        description: "Cashless hospitalisation coverage for individuals, families, and senior parents across India's top hospital networks in Bangalore, Hubli & beyond.",
+        highlights: ["Zero-room-rent & restore benefits", "No-claim bonus tracking", "Renewal & claim support"]
+      },
+      {
+        title: "Critical Illness & Super Top-Up",
+        category: "Enhanced Health",
+        icon: "activity",
+        description: "Economical add-on protection for major medical events (cancer, cardiac, stroke) and high hospital bills above ₹25L–₹1 Cr without straining premiums.",
+        highlights: ["Lumpsum payout on diagnosis", "Affordable high-sum-insured layer", "Ideal over corporate cover"]
+      },
+      {
+        title: "Child Education & Savings Plans",
+        category: "Life + Savings",
+        icon: "graduation-cap",
+        description: "Structured life insurance savings plans with premium-waiver benefits so your child's college milestones stay funded no matter what.",
+        highlights: ["Guaranteed & participating options", "Waiver of premium rider", "Long-term milestone payouts"]
+      },
+      {
+        title: "Pension & Annuity Plans",
+        category: "Retirement Income",
+        icon: "landmark",
+        description: "Lock in predictable lifetime pension income for yourself and your spouse after retirement through leading Indian life insurers.",
+        highlights: ["Immediate & deferred annuities", "Joint-life spouse protection", "Return of purchase price options"]
+      },
+      {
+        title: "Motor, Home, Travel & Business",
+        category: "General Insurance",
+        icon: "car",
+        description: "Comprehensive everyday and commercial protection — Car & Two-Wheeler, Home Structure & Contents, International Travel, Fire, Shop & Marine policies.",
+        highlights: ["Zero-dep & engine cover for vehicles", "Schengen & global travel cover", "SME, shop & commercial fire policies"]
+      }
+    ]
+  },
+
+  /**
+   * --------------------------------------------------------------------------
+   *  FAQ ITEMS (Also mirrored verbatim in index.html FAQPage JSON-LD schema)
+   * --------------------------------------------------------------------------
+   */
+  faqs: [
+    {
+      q: "Why invest through a Mutual Fund Distributor instead of guessing on apps?",
+      a: "Apps give you thousands of schemes with zero context. As an AMFI-Registered Mutual Fund Distributor, Raibagi Finserv helps you cut through noise, align schemes with your timeline and comfort with volatility, automate SIPs across leading AMCs, and stay disciplined during market ups and downs — plus you have a real person to call anytime."
+    },
+    {
+      q: "Which Mutual Fund AMCs and insurance companies do you offer?",
+      a: "We work with leading Indian AMCs (such as SBI, HDFC, ICICI Prudential, Nippon India, Kotak, Axis, Mirae Asset, Parag Parikh, DSP, Tata, UTI, Motilal Oswal, and more) and top Life, Health & General insurers (LIC, HDFC Life, ICICI Prudential Life, SBI Life, Tata AIA, Axis Max Life, Star Health, HDFC ERGO, ICICI Lombard, Niva Bupa, Care Health, Bajaj Allianz, Digit, and others). You are never restricted to a single company."
+    },
+    {
+      q: "Can I invest from Bangalore, Hubli, Gajendragad, or anywhere in India?",
+      a: "Yes. We offer in-person consultations across Bengaluru (Bangalore), Hubballi–Dharwad (Hubli), and Gajendragad — and 100% paperless online onboarding over video call and WhatsApp for clients anywhere in India."
+    },
+    {
+      q: "Is my money safe? Does it go into your account?",
+      a: "No — never. All Mutual Fund investments flow directly from your bank account to the respective SEBI-regulated AMC (or via regulated exchange platforms like BSE StAR MF / NSE NMF II), and units are held directly in your name/folio with your PAN and nominee. Insurance premiums are paid directly to the IRDAI-regulated insurer."
+    },
+    {
+      q: "What types of insurance can I purchase through Raibagi Finserv?",
+      a: "All major insurance categories: Term Life Insurance, Family Floater & Senior Citizen Health Insurance, Critical Illness & Super Top-Up plans, Child Education & Savings Plans, Pension/Annuity Plans, Motor Insurance (Car & Two-Wheeler), Home Insurance, Travel Insurance, and Commercial/Business policies."
+    },
+    {
+      q: "How much money do I need to start a SIP?",
+      a: "You can begin a Mutual Fund SIP with as little as ₹500 to ₹1,000 per month. What matters far more than the starting amount is starting early, staying consistent, and gradually stepping up your SIP as your income grows."
+    },
+    {
+      q: "Do you assist during insurance renewals and claims?",
+      a: "Yes. Buying a policy is only half the journey. We help with policy documentation, nominee updates, timely renewal reminders, and guided coordination during hospitalisation or claim paperwork so your family never feels alone in a stressful moment."
+    },
+    {
+      q: "Are Mutual Fund returns guaranteed?",
+      a: "No. Mutual Fund investments are subject to market risks, and past performance may or may not be sustained in the future. Please read all scheme-related documents carefully before investing. Calculators on this site are for illustration and educational purposes only."
+    }
+  ]
+};
+
+/**
+ * Helper to build clean WhatsApp deep-links from anywhere in the app.
+ */
+window.buildWhatsAppUrl = function (message) {
+  const num = (window.SITE_CONFIG.contact.whatsappNumber || "").replace(/[^\d]/g, "");
+  const text = encodeURIComponent(message);
+  return `https://wa.me/${num}?text=${text}`;
+};
+
+/**
+ * Helper to open WhatsApp or gracefully fall back to copy/preview modal
+ * if the user is still configuring their placeholder number.
+ */
+window.openWhatsAppLead = function (message, sourceLabel = "Consultation") {
+  const url = window.buildWhatsAppUrl(message);
+  if (window.SITE_CONFIG.contact.isPlaceholder && typeof window.showLeadPreviewModal === "function") {
+    window.showLeadPreviewModal(message, url, sourceLabel);
+    return;
+  }
+  window.open(url, "_blank", "noopener,noreferrer");
+};
+
+</script>
+<script>
+/**
+ * Raibagi Finserv — Interactive Calculators & Custom SVG Visualizations
+ * Tools: Hero SIP Preview, SIP & Step-Up SIP, Goal Planner,
+ *        Insurance Cover Estimator, Quick Risk Profile Checkup.
+ */
+
+(function () {
+  const INR_FMT = new Intl.NumberFormat("en-IN", { maximumFractionDigits: 0 });
+
+  function formatINR(num) {
+    if (!isFinite(num) || num <= 0) return "₹0";
+    return "₹" + INR_FMT.format(Math.round(num));
+  }
+
+  function formatCompact(num) {
+    if (!isFinite(num) || num <= 0) return "₹0";
+    if (num >= 1e7) {
+      const cr = num / 1e7;
+      return "₹" + (cr >= 100 ? cr.toFixed(0) : cr >= 10 ? cr.toFixed(1) : cr.toFixed(2)).replace(/\.00$/, "").replace(/(\.\d)0$/, "$1") + " Cr";
+    }
+    if (num >= 1e5) {
+      const lk = num / 1e5;
+      return "₹" + (lk >= 10 ? lk.toFixed(1) : lk.toFixed(2)).replace(/\.00$/, "").replace(/(\.\d)0$/, "$1") + " L";
+    }
+    if (num >= 1e3) {
+      return "₹" + Math.round(num / 1e3) + "K";
+    }
+    return formatINR(num);
+  }
+
+  function setRangeFill(el) {
+    if (!el) return;
+    const min = parseFloat(el.min) || 0;
+    const max = parseFloat(el.max) || 100;
+    const val = parseFloat(el.value) || 0;
+    const pct = Math.max(0, Math.min(100, ((val - min) / (max - min)) * 100));
+    el.style.setProperty("--fill", pct + "%");
+  }
+
+  /**
+   * Simulate monthly SIP with annual step-up (beginning-of-month deposits).
+   */
+  function simulateSip(monthly, annualRate, years, stepUpPct = 0) {
+    const r = annualRate / 100 / 12;
+    const s = stepUpPct / 100;
+    let balance = 0;
+    let invested = 0;
+    const series = [{ year: 0, invested: 0, total: 0, gains: 0 }];
+
+    for (let y = 0; y < years; y++) {
+      const pmt = monthly * Math.pow(1 + s, y);
+      for (let m = 0; m < 12; m++) {
+        balance = (balance + pmt) * (1 + r);
+        invested += pmt;
+      }
+      series.push({
+        year: y + 1,
+        invested,
+        total: balance,
+        gains: Math.max(0, balance - invested)
+      });
+    }
+
+    return {
+      invested,
+      total: balance,
+      gains: Math.max(0, balance - invested),
+      series
+    };
+  }
+
+  /**
+   * Solve for starting monthly SIP required to hit target future value.
+   */
+  function solveRequiredSip(targetFV, annualRate, years, stepUpPct = 0) {
+    const unit = simulateSip(1, annualRate, years, stepUpPct);
+    return unit.total > 0 ? targetFV / unit.total : 0;
+  }
+
+  /**
+   * Build crisp responsive SVG area chart with hover crosshair & tooltip.
+   */
+  function renderAreaChart(svgEl, tooltipEl, series, opts = {}) {
+    if (!svgEl || !series || series.length < 2) return;
+    const W = 520;
+    const H = opts.height || 205;
+    const pad = opts.mini ? { t: 8, r: 6, b: 8, l: 6 } : { t: 16, r: 14, b: 26, l: 48 };
+    const plotW = W - pad.l - pad.r;
+    const plotH = H - pad.t - pad.b;
+
+    const maxVal = Math.max(...series.map((d) => d.total), 1) * 1.08;
+    const xOf = (i) => pad.l + (i / (series.length - 1)) * plotW;
+    const yOf = (v) => pad.t + plotH - (v / maxVal) * plotH;
+
+    const totalLine = series.map((d, i) => `${i === 0 ? "M" : "L"}${xOf(i).toFixed(1)},${yOf(d.total).toFixed(1)}`).join(" ");
+    const invLine = series.map((d, i) => `${i === 0 ? "M" : "L"}${xOf(i).toFixed(1)},${yOf(d.invested).toFixed(1)}`).join(" ");
+    const bottomY = (pad.t + plotH).toFixed(1);
+    const totalArea = `${totalLine} L${xOf(series.length - 1).toFixed(1)},${bottomY} L${xOf(0).toFixed(1)},${bottomY} Z`;
+    const invArea = `${invLine} L${xOf(series.length - 1).toFixed(1)},${bottomY} L${xOf(0).toFixed(1)},${bottomY} Z`;
+
+    const gid = opts.uid || "c1";
+    let gridMarkup = "";
+    if (!opts.mini) {
+      for (let step = 0; step <= 3; step++) {
+        const val = (maxVal / 3) * step;
+        const y = yOf(val).toFixed(1);
+        gridMarkup += `
+          <line x1="${pad.l}" y1="${y}" x2="${W - pad.r}" y2="${y}" stroke="#e2e8f0" stroke-dasharray="3 4" />
+          <text x="${pad.l - 8}" y="${Number(y) + 4}" text-anchor="end" font-size="10.5" fill="#94a3b8" font-family="Inter,sans-serif">${formatCompact(val)}</text>`;
+      }
+      const xTicks = series.length <= 6 ? series.length - 1 : 4;
+      const seen = new Set();
+      for (let t = 0; t <= xTicks; t++) {
+        const idx = Math.round((t / xTicks) * (series.length - 1));
+        if (seen.has(idx)) continue;
+        seen.add(idx);
+        gridMarkup += `<text x="${xOf(idx).toFixed(1)}" y="${H - 6}" text-anchor="middle" font-size="10.5" fill="#94a3b8" font-family="Inter,sans-serif">Yr ${series[idx].year}</text>`;
+      }
+    }
+
+    svgEl.setAttribute("viewBox", `0 0 ${W} ${H}`);
+    svgEl.innerHTML = `
+      <defs>
+        <linearGradient id="tot_${gid}" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#10b981" stop-opacity="0.34"/>
+          <stop offset="100%" stop-color="#10b981" stop-opacity="0.02"/>
+        </linearGradient>
+        <linearGradient id="inv_${gid}" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#6366f1" stop-opacity="0.28"/>
+          <stop offset="100%" stop-color="#6366f1" stop-opacity="0.04"/>
+        </linearGradient>
+      </defs>
+      ${gridMarkup}
+      <path d="${totalArea}" fill="url(#tot_${gid})" />
+      <path d="${invArea}" fill="url(#inv_${gid})" />
+      <path d="${totalLine}" fill="none" stroke="#059669" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="${invLine}" fill="none" stroke="#4f46e5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3" />
+      <line class="hover-line" x1="0" y1="${pad.t}" x2="0" y2="${pad.t + plotH}" stroke="#0f172a" stroke-width="1" stroke-dasharray="3 3" opacity="0" />
+      <circle class="hover-tot" cx="0" cy="0" r="5" fill="#059669" stroke="#ffffff" stroke-width="2" opacity="0" />
+      <circle class="hover-inv" cx="0" cy="0" r="4" fill="#4f46e5" stroke="#ffffff" stroke-width="2" opacity="0" />
+      <rect class="hit-area" x="${pad.l}" y="${pad.t}" width="${plotW}" height="${plotH}" fill="transparent" style="cursor:crosshair" />
+    `;
+
+    if (opts.mini || !tooltipEl) return;
+
+    const hit = svgEl.querySelector(".hit-area");
+    const vLine = svgEl.querySelector(".hover-line");
+    const dotTot = svgEl.querySelector(".hover-tot");
+    const dotInv = svgEl.querySelector(".hover-inv");
+
+    function updateHover(clientX) {
+      const rect = svgEl.getBoundingClientRect();
+      const relX = ((clientX - rect.left) / rect.width) * W;
+      const ratio = Math.max(0, Math.min(1, (relX - pad.l) / plotW));
+      const idx = Math.round(ratio * (series.length - 1));
+      const d = series[idx];
+      const cx = xOf(idx);
+      const cyT = yOf(d.total);
+      const cyI = yOf(d.invested);
+
+      vLine.setAttribute("x1", cx);
+      vLine.setAttribute("x2", cx);
+      vLine.setAttribute("opacity", "0.45");
+      dotTot.setAttribute("cx", cx);
+      dotTot.setAttribute("cy", cyT);
+      dotTot.setAttribute("opacity", "1");
+      dotInv.setAttribute("cx", cx);
+      dotInv.setAttribute("cy", cyI);
+      dotInv.setAttribute("opacity", "1");
+
+      tooltipEl.innerHTML = `
+        <div class="tt-year">Year ${d.year}</div>
+        <div><span>Total</span><strong>${formatCompact(d.total)}</strong></div>
+        <div><span>Invested</span><span>${formatCompact(d.invested)}</span></div>
+        <div><span>Est. Gains</span><span>${formatCompact(d.gains)}</span></div>
+      `;
+      const pctX = Math.max(18, Math.min(82, (cx / W) * 100));
+      const pctY = Math.max(18, (cyT / H) * 100);
+      tooltipEl.style.left = pctX + "%";
+      tooltipEl.style.top = pctY + "%";
+      tooltipEl.classList.add("visible");
+    }
+
+    function hideHover() {
+      vLine.setAttribute("opacity", "0");
+      dotTot.setAttribute("opacity", "0");
+      dotInv.setAttribute("opacity", "0");
+      tooltipEl.classList.remove("visible");
+    }
+
+    hit.addEventListener("pointermove", (e) => updateHover(e.clientX));
+    hit.addEventListener("pointerdown", (e) => updateHover(e.clientX));
+    hit.addEventListener("pointerleave", hideHover);
+  }
+
+  /**
+   * 1. HERO MINI SIP PREVIEW
+   */
+  function initHeroPreview() {
+    const slider = document.getElementById("hero-sip-slider");
+    const amtLabel = document.getElementById("hero-sip-val");
+    const totalOut = document.getElementById("hero-proj-total");
+    const invOut = document.getElementById("hero-proj-inv");
+    const gainOut = document.getElementById("hero-proj-gain");
+    const chart = document.getElementById("hero-mini-chart");
+    const waBtn = document.getElementById("hero-wa-btn");
+    if (!slider) return;
+
+    function update() {
+      const monthly = Number(slider.value);
+      setRangeFill(slider);
+      const res = simulateSip(monthly, 12, 15, 0);
+      amtLabel.textContent = formatINR(monthly) + "/mo";
+      totalOut.textContent = formatCompact(res.total);
+      invOut.textContent = formatCompact(res.invested);
+      gainOut.textContent = formatCompact(res.gains);
+      renderAreaChart(chart, null, res.series, { mini: true, height: 122, uid: "hero" });
+    }
+
+    slider.addEventListener("input", update);
+    if (waBtn) {
+      waBtn.addEventListener("click", () => {
+        const monthly = Number(slider.value);
+        const res = simulateSip(monthly, 12, 15, 0);
+        const msg = `Hi ${window.SITE_CONFIG.founder.name}, I tried the quick SIP preview on ${window.SITE_CONFIG.brand.name}.\n• Monthly SIP: ${formatINR(monthly)}\n• Horizon: 15 yrs (at illustrative 12% p.a.)\n• Estimated Value: ${formatCompact(res.total)}\n\nI'd like to discuss starting my SIP.`;
+        window.openWhatsAppLead(msg, "Hero SIP Preview");
+      });
+    }
+    update();
+  }
+
+  /**
+   * 2. FULL SIP & STEP-UP SIP CALCULATOR
+   */
+  function initSipCalculator() {
+    const mEl = document.getElementById("sip-monthly");
+    const rEl = document.getElementById("sip-rate");
+    const yEl = document.getElementById("sip-years");
+    const sEl = document.getElementById("sip-stepup");
+    if (!mEl || !rEl || !yEl || !sEl) return;
+
+    const mVal = document.getElementById("sip-monthly-val");
+    const rVal = document.getElementById("sip-rate-val");
+    const yVal = document.getElementById("sip-years-val");
+    const sVal = document.getElementById("sip-stepup-val");
+
+    const outTotal = document.getElementById("sip-out-total");
+    const outInv = document.getElementById("sip-out-invested");
+    const outGain = document.getElementById("sip-out-gains");
+    const outMult = document.getElementById("sip-out-mult");
+    const bonusBox = document.getElementById("sip-bonus-box");
+    const chart = document.getElementById("sip-chart");
+    const tip = document.getElementById("sip-tooltip");
+    const cta = document.getElementById("sip-wa-cta");
+
+    function update() {
+      [mEl, rEl, yEl, sEl].forEach(setRangeFill);
+      const m = Number(mEl.value);
+      const r = Number(rEl.value);
+      const y = Number(yEl.value);
+      const s = Number(sEl.value);
+
+      mVal.textContent = formatINR(m);
+      rVal.textContent = r.toFixed(1).replace(/\.0$/, "") + "% p.a.";
+      yVal.textContent = y + (y === 1 ? " yr" : " yrs");
+      sVal.textContent = s === 0 ? "Flat (0%)" : s + "% / yr";
+
+      const res = simulateSip(m, r, y, s);
+      const flat = simulateSip(m, r, y, 0);
+      const extra = Math.max(0, res.total - flat.total);
+
+      outTotal.textContent = formatCompact(res.total);
+      outInv.textContent = formatCompact(res.invested);
+      outGain.textContent = formatCompact(res.gains);
+      outMult.textContent = (res.invested > 0 ? (res.total / res.invested).toFixed(2) : "1.00") + "×";
+
+      if (s > 0 && extra > 1000) {
+        bonusBox.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg><span>Step-Up boost: adding <strong>+${s}% every year</strong> builds <strong>${formatCompact(extra)} extra</strong> compared to a flat SIP.</span>`;
+      } else {
+        bonusBox.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg><span>Try increasing the <strong>Annual Step-Up</strong> slider to see how small yearly raises accelerate compounding.</span>`;
+      }
+
+      renderAreaChart(chart, tip, res.series, { uid: "sip", height: 210 });
+    }
+
+    [mEl, rEl, yEl, sEl].forEach((el) => el.addEventListener("input", update));
+    cta.addEventListener("click", () => {
+      const m = Number(mEl.value);
+      const r = Number(rEl.value);
+      const y = Number(yEl.value);
+      const s = Number(sEl.value);
+      const res = simulateSip(m, r, y, s);
+      const msg = `Hi ${window.SITE_CONFIG.founder.name}, I explored the SIP Calculator on ${window.SITE_CONFIG.brand.name}.\n• Monthly SIP: ${formatINR(m)}\n• Annual Step-Up: ${s}%\n• Duration: ${y} years\n• Illustrative Return: ${r}% p.a.\n• Estimated Total: ${formatCompact(res.total)} (Invested: ${formatCompact(res.invested)})\n\nPlease help me pick suitable Mutual Fund categories.`;
+      window.openWhatsAppLead(msg, "SIP Calculator");
+    });
+    update();
+  }
+
+  /**
+   * 3. GOAL / CROREPATI PLANNER
+   */
+  function initGoalPlanner() {
+    const costEl = document.getElementById("goal-cost");
+    const yrsEl = document.getElementById("goal-years");
+    const retEl = document.getElementById("goal-rate");
+    const infToggle = document.getElementById("goal-inflation");
+    const presets = document.querySelectorAll("[data-goal-preset]");
+    if (!costEl || !yrsEl || !retEl) return;
+
+    let activeGoal = "Retirement";
+    const costVal = document.getElementById("goal-cost-val");
+    const yrsVal = document.getElementById("goal-years-val");
+    const retVal = document.getElementById("goal-rate-val");
+
+    const outSip = document.getElementById("goal-out-sip");
+    const outStepSip = document.getElementById("goal-out-stepsip");
+    const outTarget = document.getElementById("goal-out-target");
+    const outLump = document.getElementById("goal-out-lump");
+    const outDonutPct = document.getElementById("goal-donut-pct");
+    const arcInv = document.getElementById("goal-donut-inv");
+    const arcGain = document.getElementById("goal-donut-gain");
+    const outInvLeg = document.getElementById("goal-leg-inv");
+    const outGainLeg = document.getElementById("goal-leg-gain");
+    const cta = document.getElementById("goal-wa-cta");
+
+    const CIRC = 2 * Math.PI * 56;
+
+    function update() {
+      [costEl, yrsEl, retEl].forEach(setRangeFill);
+      const cost = Number(costEl.value);
+      const yrs = Number(yrsEl.value);
+      const rate = Number(retEl.value);
+      const adj = infToggle.checked;
+
+      costVal.textContent = formatCompact(cost);
+      yrsVal.textContent = yrs + (yrs === 1 ? " yr" : " yrs");
+      retVal.textContent = rate.toFixed(1).replace(/\.0$/, "") + "% p.a.";
+
+      const fv = adj ? cost * Math.pow(1.06, yrs) : cost;
+      const reqFlat = solveRequiredSip(fv, rate, yrs, 0);
+      const reqStep = solveRequiredSip(fv, rate, yrs, 10);
+      const lumpsum = fv / Math.pow(1 + rate / 100, yrs);
+      const investedTotal = reqFlat * 12 * yrs;
+      const gainTotal = Math.max(0, fv - investedTotal);
+
+      outSip.textContent = formatINR(reqFlat) + "/mo";
+      outStepSip.textContent = formatINR(reqStep) + "/mo";
+      outTarget.textContent = formatCompact(fv);
+      outLump.textContent = formatCompact(lumpsum);
+      outInvLeg.textContent = formatCompact(investedTotal);
+      outGainLeg.textContent = formatCompact(gainTotal);
+
+      const gainShare = fv > 0 ? gainTotal / fv : 0;
+      const invShare = 1 - gainShare;
+      outDonutPct.textContent = Math.round(gainShare * 100) + "%";
+      arcGain.setAttribute("stroke-dasharray", `${(gainShare * CIRC).toFixed(1)} ${CIRC}`);
+      arcInv.setAttribute("stroke-dasharray", `${(invShare * CIRC).toFixed(1)} ${CIRC}`);
+      arcInv.setAttribute("stroke-dashoffset", `-${(gainShare * CIRC).toFixed(1)}`);
+    }
+
+    presets.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        presets.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeGoal = btn.dataset.goalPreset;
+        costEl.value = btn.dataset.cost;
+        yrsEl.value = btn.dataset.years;
+        update();
+      });
+    });
+
+    [costEl, yrsEl, retEl, infToggle].forEach((el) => el.addEventListener("input", update));
+    cta.addEventListener("click", () => {
+      const cost = Number(costEl.value);
+      const yrs = Number(yrsEl.value);
+      const rate = Number(retEl.value);
+      const fv = infToggle.checked ? cost * Math.pow(1.06, yrs) : cost;
+      const reqFlat = solveRequiredSip(fv, rate, yrs, 0);
+      const reqStep = solveRequiredSip(fv, rate, yrs, 10);
+      const msg = `Hi ${window.SITE_CONFIG.founder.name}, I planned my "${activeGoal}" goal on ${window.SITE_CONFIG.brand.name}.\n• Target (today's value): ${formatCompact(cost)}\n• Time Horizon: ${yrs} yrs\n• Inflation-adjusted Target: ${formatCompact(fv)}\n• Est. Flat SIP: ${formatINR(reqFlat)}/mo (or ${formatINR(reqStep)}/mo with 10% step-up)\n\nCan we discuss a goal-based Mutual Fund plan?`;
+      window.openWhatsAppLead(msg, "Goal Planner");
+    });
+    update();
+  }
+
+  /**
+   * 4. INSURANCE COVER ESTIMATOR (TERM LIFE + HEALTH)
+   */
+  function initInsuranceEstimator() {
+    const ageEl = document.getElementById("ins-age");
+    const incEl = document.getElementById("ins-income");
+    const loanEl = document.getElementById("ins-loans");
+    const existEl = document.getElementById("ins-existing");
+    const depEl = document.getElementById("ins-deps");
+    const cityEl = document.getElementById("ins-city");
+    const parentsEl = document.getElementById("ins-parents");
+    if (!ageEl || !incEl) return;
+
+    const ageVal = document.getElementById("ins-age-val");
+    const incVal = document.getElementById("ins-income-val");
+    const loanVal = document.getElementById("ins-loans-val");
+    const existVal = document.getElementById("ins-existing-val");
+    const outTerm = document.getElementById("ins-out-term");
+    const outHealth = document.getElementById("ins-out-health");
+    const outNote = document.getElementById("ins-out-note");
+    const outTip = document.getElementById("ins-tip-box");
+    const cta = document.getElementById("ins-wa-cta");
+
+    function roundSlab(val, step) {
+      return Math.ceil(val / step) * step;
+    }
+
+    function update() {
+      [ageEl, incEl, loanEl, existEl].forEach(setRangeFill);
+      const age = Number(ageEl.value);
+      const inc = Number(incEl.value);
+      const loans = Number(loanEl.value);
+      const exist = Number(existEl.value);
+      const deps = Number(depEl.value);
+      const city = cityEl.value;
+      const parents = parentsEl.checked;
+
+      ageVal.textContent = age + " yrs";
+      incVal.textContent = formatCompact(inc) + "/yr";
+      loanVal.textContent = loans === 0 ? "₹0" : formatCompact(loans);
+      existVal.textContent = exist === 0 ? "₹0" : formatCompact(exist);
+
+      const mult = age <= 35 ? 15 : age <= 45 ? 12 : age <= 55 ? 10 : 7;
+      const depFactor = deps >= 3 ? 1.15 : deps >= 1 ? 1.0 : 0.6;
+      const rawTerm = Math.max(0, inc * mult * depFactor + loans - exist);
+      const termRec = rawTerm > 0 ? Math.max(5e6, roundSlab(rawTerm, 2.5e6)) : 0;
+
+      const baseHealth = city === "metro" ? 15e5 : city === "tier2" ? 10e5 : 7.5e5;
+      const extraDep = Math.max(0, deps - 1) * 2.5e5;
+      const ageBump = age >= 40 ? 5e5 : 0;
+      const rawHealth = baseHealth + extraDep + ageBump;
+      const healthRec = rawHealth <= 10e5 ? 10e5 : rawHealth <= 15e5 ? 15e5 : rawHealth <= 20e5 ? 20e5 : rawHealth <= 25e5 ? 25e5 : 30e5;
+
+      outTerm.textContent = termRec === 0 ? "Already Covered" : formatCompact(termRec);
+      outHealth.textContent = formatCompact(healthRec);
+      outNote.textContent = `Based on ${mult}× income rule + loans minus existing cover`;
+
+      const cityLabel = city === "metro" ? "Bangalore (Metro)" : city === "tier2" ? "Hubli (Tier-2)" : "Gajendragad (Tier-3)";
+      outTip.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span><strong>Smart Tip (${cityLabel}):</strong> Consider a <strong>${formatCompact(Math.min(healthRec, 10e5))} base policy</strong> + a <strong>₹25L–₹50L Super Top-Up</strong>${parents ? " plus a <strong>separate Senior Citizen plan</strong> for parents so your family premium stays lower." : " to guard against major hospital bills affordably."}</span>`;
+    }
+
+    [ageEl, incEl, loanEl, existEl, depEl, cityEl, parentsEl].forEach((el) => {
+      el.addEventListener("input", update);
+      el.addEventListener("change", update);
+    });
+
+    cta.addEventListener("click", () => {
+      const msg = `Hi ${window.SITE_CONFIG.founder.name}, I used the Protection Estimator on ${window.SITE_CONFIG.brand.name}.\n• Age: ${ageEl.value} yrs | Dependents: ${depEl.value}\n• Annual Income: ${formatCompact(Number(incEl.value))}\n• Est. Term Life Cover: ${outTerm.textContent}\n• Est. Family Health Cover: ${outHealth.textContent}\n• Parents Separate Cover: ${parentsEl.checked ? "Yes" : "No"}\n\nPlease share insurer options to compare.`;
+      window.openWhatsAppLead(msg, "Insurance Estimator");
+    });
+    update();
+  }
+
+  /**
+   * 5. QUICK RISK PROFILE CHECKUP (4 QUESTIONS)
+   */
+  function initRiskQuiz() {
+    const questions = [
+      {
+        id: "q1",
+        title: "1. How long can you keep this money invested?",
+        opts: [
+          { label: "Less than 3 years", score: 1 },
+          { label: "3 – 5 years", score: 2 },
+          { label: "5 – 10 years", score: 3 },
+          { label: "10+ years", score: 4 }
+        ]
+      },
+      {
+        id: "q2",
+        title: "2. If markets fall 20% in a bad year, you would:",
+        opts: [
+          { label: "Exit immediately to avoid more loss", score: 1 },
+          { label: "Pause SIPs and wait for stability", score: 2 },
+          { label: "Stay invested calmly & continue SIP", score: 3 },
+          { label: "Top up extra while prices are lower", score: 4 }
+        ]
+      },
+      {
+        id: "q3",
+        title: "3. What is your primary objective?",
+        opts: [
+          { label: "Capital safety & stable payouts", score: 1 },
+          { label: "Steady growth beating FDs", score: 2 },
+          { label: "Long-term goal wealth creation", score: 3 },
+          { label: "Maximum long-term growth", score: 4 }
+        ]
+      },
+      {
+        id: "q4",
+        title: "4. Your experience with Mutual Funds / Equity:",
+        opts: [
+          { label: "Brand new (FD / RD only so far)", score: 1 },
+          { label: "Started recently with small SIPs", score: 2 },
+          { label: "Invested for 2–5 years", score: 3 },
+          { label: "Comfortable across market cycles", score: 4 }
+        ]
+      }
+    ];
+
+    const host = document.getElementById("quiz-questions");
+    if (!host) return;
+
+    const answers = { q1: 3, q2: 3, q3: 3, q4: 2 };
+    const bar = document.getElementById("quiz-progress-bar");
+    const badge = document.getElementById("risk-badge");
+    const title = document.getElementById("risk-title");
+    const desc = document.getElementById("risk-desc");
+    const eqLbl = document.getElementById("alloc-eq-lbl");
+    const dtLbl = document.getElementById("alloc-dt-lbl");
+    const glLbl = document.getElementById("alloc-gl-lbl");
+    const eqBar = document.getElementById("alloc-eq-bar");
+    const dtBar = document.getElementById("alloc-dt-bar");
+    const glBar = document.getElementById("alloc-gl-bar");
+    const cta = document.getElementById("risk-wa-cta");
+
+    function profileFor(score) {
+      if (score <= 6) {
+        return {
+          name: "Conservative",
+          tag: "Safety First",
+          desc: "Prioritises lower volatility and stability with selective equity exposure for inflation protection.",
+          eq: 25, dt: 65, gl: 10
+        };
+      }
+      if (score <= 9) {
+        return {
+          name: "Balanced",
+          tag: "Steady Compounder",
+          desc: "A comfortable mix of equity and debt funds aimed at smoother rides over 3–7 year horizons.",
+          eq: 45, dt: 45, gl: 10
+        };
+      }
+      if (score <= 12) {
+        return {
+          name: "Moderate Growth",
+          tag: "Wealth Builder",
+          desc: "Tilted toward diversified equity Mutual Funds for long-term goals, cushioned by debt & gold.",
+          eq: 65, dt: 25, gl: 10
+        };
+      }
+      return {
+        name: "Aggressive Growth",
+        tag: "Long-Term Focused",
+        desc: "High equity orientation suitable for 8–10+ year horizons where you can ride out interim dips.",
+        eq: 80, dt: 12, gl: 8
+      };
+    }
+
+    function renderQuiz() {
+      host.innerHTML = questions
+        .map(
+          (q) => `
+          <div class="quiz-q">
+            <h4>${q.title}</h4>
+            <div class="quiz-opts">
+              ${q.opts
+                .map(
+                  (o) => `<button type="button" class="quiz-opt ${answers[q.id] === o.score ? "selected" : ""}" data-q="${q.id}" data-score="${o.score}">${o.label}</button>`
+                )
+                .join("")}
+            </div>
+          </div>`
+        )
+        .join("");
+
+      host.querySelectorAll(".quiz-opt").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          answers[btn.dataset.q] = Number(btn.dataset.score);
+          renderQuiz();
+          updateResult();
+        });
+      });
+    }
+
+    function updateResult() {
+      const total = Object.values(answers).reduce((a, b) => a + b, 0);
+      const p = profileFor(total);
+      bar.style.width = `${((total - 4) / 12) * 100}%`;
+      badge.textContent = p.tag;
+      title.textContent = p.name;
+      desc.textContent = p.desc;
+
+      eqLbl.textContent = p.eq + "%";
+      dtLbl.textContent = p.dt + "%";
+      glLbl.textContent = p.gl + "%";
+      eqBar.style.width = p.eq + "%";
+      dtBar.style.width = p.dt + "%";
+      glBar.style.width = p.gl + "%";
+    }
+
+    cta.addEventListener("click", () => {
+      const total = Object.values(answers).reduce((a, b) => a + b, 0);
+      const p = profileFor(total);
+      const msg = `Hi ${window.SITE_CONFIG.founder.name}, I completed the Risk Profile Checkup on ${window.SITE_CONFIG.brand.name}.\n• Profile: ${p.name} (Score ${total}/16)\n• Illustrative Mix: ${p.eq}% Equity / ${p.dt}% Debt / ${p.gl}% Gold & Liquid\n\nI'd love to discuss Mutual Fund categories suited to my goals.`;
+      window.openWhatsAppLead(msg, "Risk Profile Checkup");
+    });
+
+    renderQuiz();
+    updateResult();
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    initHeroPreview();
+    initSipCalculator();
+    initGoalPlanner();
+    initInsuranceEstimator();
+    initRiskQuiz();
+  });
+})();
+
+</script>
+<script>
+/**
+ * Raibagi Finserv — Core UI, Hydration, Animations & WhatsApp Lead Flow
+ */
+
+(function () {
+  const cfg = window.SITE_CONFIG;
+
+  const ICONS = {
+    "trending-up": `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg>`,
+    "layers": `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 3 2 8 12 13 22 8 12 3"/><polyline points="2 13 12 18 22 13"/><polyline points="2 18 12 23 22 18"/></svg>`,
+    "percent": `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="19" y1="5" x2="5" y2="19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg>`,
+    "target": `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>`,
+    "wallet": `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="14" rx="3"/><path d="M16 13h2"/><path d="M3 9h18"/></svg>`,
+    "shield-check": `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3.5V12c0 4.8-3.4 8.2-8 9.5C7.4 20.2 4 16.8 4 12V6.5L12 3z"/><polyline points="9 12 11 14 15 10"/></svg>`,
+    "shield": `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3.5V12c0 4.8-3.4 8.2-8 9.5C7.4 20.2 4 16.8 4 12V6.5L12 3z"/></svg>`,
+    "heart-pulse": `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h4l2-4 3 8 2-4h5"/><rect x="3" y="4" width="18" height="16" rx="4"/></svg>`,
+    "activity": `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="2 12 6 12 9 4 15 20 18 12 22 12"/></svg>`,
+    "graduation-cap": `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 4 2 9 12 14 22 9 12 4"/><path d="M6 11v5c0 1.8 2.7 3 6 3s6-1.2 6-3v-5"/></svg>`,
+    "landmark": `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 3 3 8 21 8 12 3"/><line x1="6" y1="8" x2="6" y2="17"/><line x1="12" y1="8" x2="12" y2="17"/><line x1="18" y1="8" x2="18" y2="17"/><line x1="3" y1="20" x2="21" y2="20"/></svg>`,
+    "car": `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16v-3l2-5h12l2 5v3"/><rect x="3" y="13" width="18" height="5" rx="2"/><circle cx="7.5" cy="18.5" r="1.5"/><circle cx="16.5" cy="18.5" r="1.5"/></svg>`,
+    "check": `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 12 10 17 19 7"/></svg>`,
+    "arrow-right": `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>`,
+    "pin": `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.2-6-10a6 6 0 1112 0c0 4.8-6 10-6 10z"/><circle cx="12" cy="11" r="2"/></svg>`
+  };
+
+  function showToast(text) {
+    let t = document.getElementById("app-toast");
+    if (!t) {
+      t = document.createElement("div");
+      t.id = "app-toast";
+      t.className = "toast";
+      document.body.appendChild(t);
+    }
+    t.textContent = text;
+    t.classList.add("show");
+    clearTimeout(t._timer);
+    t._timer = setTimeout(() => t.classList.remove("show"), 2600);
+  }
+
+  function hydrateBrand() {
+    document.querySelectorAll("[data-brand-name]").forEach((el) => (el.textContent = cfg.brand.name));
+    document.querySelectorAll("[data-brand-tagline]").forEach((el) => (el.textContent = cfg.brand.mandatoryTagline));
+    document.querySelectorAll("[data-founder-name]").forEach((el) => (el.textContent = cfg.founder.name));
+    document.querySelectorAll("[data-founder-role]").forEach((el) => (el.textContent = cfg.founder.role));
+    document.querySelectorAll("[data-founder-bio]").forEach((el) => (el.textContent = cfg.founder.bio));
+    document.querySelectorAll("[data-founder-story]").forEach((el) => (el.textContent = cfg.founder.story));
+    document.querySelectorAll("[data-contact-phone]").forEach((el) => (el.textContent = cfg.contact.phoneDisplay));
+    document.querySelectorAll("[data-contact-email]").forEach((el) => (el.textContent = cfg.contact.email));
+    document.querySelectorAll("[data-contact-hours]").forEach((el) => (el.textContent = cfg.contact.hours));
+    document.querySelectorAll("[data-arn]").forEach((el) => (el.textContent = cfg.compliance.arn));
+    document.querySelectorAll("[data-euin]").forEach((el) => (el.textContent = cfg.compliance.euin));
+    document.querySelectorAll("[data-irdai]").forEach((el) => (el.textContent = cfg.compliance.irdaiCode));
+    document.querySelectorAll("[data-year]").forEach((el) => (el.textContent = new Date().getFullYear()));
+
+    // Founder photo hook
+    const photoHost = document.getElementById("founder-visual-box");
+    if (photoHost && cfg.founder.photoUrl) {
+      const img = document.createElement("img");
+      img.src = cfg.founder.photoUrl;
+      img.alt = `${cfg.founder.name} — ${cfg.brand.name}`;
+      photoHost.prepend(img);
+    }
+
+    // Founder highlights
+    const hlHost = document.getElementById("founder-highlights");
+    if (hlHost) {
+      hlHost.innerHTML = cfg.founder.highlights
+        .map((item) => `<div class="about-check">${ICONS.check}<span>${item}</span></div>`)
+        .join("");
+    }
+  }
+
+  function initScrollChrome() {
+    const header = document.getElementById("site-header");
+    const prog = document.getElementById("scroll-progress");
+
+    function onScroll() {
+      const y = window.scrollY || 0;
+      if (header) header.classList.toggle("scrolled", y > 24);
+      if (prog) {
+        const docH = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docH > 0 ? Math.min(1, y / docH) : 0;
+        prog.style.transform = `scaleX(${pct.toFixed(4)})`;
+      }
+    }
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+
+    // Active nav section highlight
+    const links = Array.from(document.querySelectorAll(".nav-links a[href^='#']"));
+    const sections = links
+      .map((a) => document.querySelector(a.getAttribute("href")))
+      .filter(Boolean);
+
+    if ("IntersectionObserver" in window && sections.length) {
+      const spy = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            const id = "#" + entry.target.id;
+            links.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === id));
+          });
+        },
+        { rootMargin: "-40% 0px -50% 0px" }
+      );
+      sections.forEach((sec) => spy.observe(sec));
+    }
+  }
+
+  function initRevealAndCounters() {
+    const targets = document.querySelectorAll(".reveal");
+    if ("IntersectionObserver" in window) {
+      const obs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add("in-view");
+              obs.unobserve(e.target);
+            }
+          });
+        },
+        { threshold: 0.12 }
+      );
+      targets.forEach((el) => obs.observe(el));
+    } else {
+      targets.forEach((el) => el.classList.add("in-view"));
+    }
+
+    const counters = document.querySelectorAll("[data-count-to]");
+    if ("IntersectionObserver" in window && counters.length) {
+      const cObs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (!e.isIntersecting) return;
+            const el = e.target;
+            const to = Number(el.dataset.countTo);
+            const suffix = el.dataset.suffix || "";
+            const start = performance.now();
+            const dur = 950;
+
+            function frame(now) {
+              const p = Math.min(1, (now - start) / dur);
+              const eased = 1 - Math.pow(1 - p, 3);
+              el.innerHTML = Math.round(to * eased) + (suffix ? `<span>${suffix}</span>` : "");
+              if (p < 1) requestAnimationFrame(frame);
+            }
+            requestAnimationFrame(frame);
+            cObs.unobserve(el);
+          });
+        },
+        { threshold: 0.4 }
+      );
+      counters.forEach((c) => cObs.observe(c));
+    }
+  }
+
+  function positionIndicator(tabContainer) {
+    const indicator = tabContainer.querySelector(".seg-tab-indicator");
+    const active = tabContainer.querySelector(".seg-tab.active");
+    if (!indicator || !active) return;
+    indicator.style.width = active.offsetWidth + "px";
+    indicator.style.transform = `translateX(${active.offsetLeft - 5}px)`;
+  }
+
+  function initMarquees() {
+    const amcTrack = document.getElementById("marquee-amcs");
+    const insTrack = document.getElementById("marquee-insurers");
+
+    if (amcTrack) {
+      const items = cfg.partners.amcs
+        .map((p) => `<span class="partner-pill"><span class="dot"></span>${p.name}</span>`)
+        .join("");
+      amcTrack.innerHTML = items + items;
+    }
+    if (insTrack) {
+      const combined = [...cfg.partners.lifeInsurers, ...cfg.partners.healthGeneralInsurers];
+      const items = combined
+        .map((p) => `<span class="partner-pill insurer"><span class="dot"></span>${p.name}</span>`)
+        .join("");
+      insTrack.innerHTML = items + items;
+    }
+  }
+
+  function initSolutionsExplorer() {
+    const tabGroup = document.getElementById("solutions-tabs");
+    const grid = document.getElementById("solutions-grid");
+    if (!tabGroup || !grid) return;
+
+    function render(key) {
+      const isIns = key === "insurance";
+      const list = cfg.solutions[key] || [];
+      grid.classList.add("switching");
+      setTimeout(() => {
+        grid.innerHTML = list
+          .map(
+            (s) => `
+          <article class="sol-card ${isIns ? "insurance-card" : ""}">
+            <div class="sol-top">
+              <div class="icon-box ${isIns ? "indigo" : ""}">${ICONS[s.icon] || ICONS.shield}</div>
+              <span class="sol-tag">${s.category}</span>
+            </div>
+            <h3>${s.title}</h3>
+            <p>${s.description}</p>
+            <ul class="sol-list">
+              ${s.highlights.map((h) => `<li>${ICONS.check}<span>${h}</span></li>`).join("")}
+            </ul>
+            <div class="sol-action">
+              <button type="button" class="link-cta" data-enquire="${encodeURIComponent(s.title)}">
+                Enquire on WhatsApp ${ICONS["arrow-right"]}
+              </button>
+            </div>
+          </article>`
+          )
+          .join("");
+
+        grid.querySelectorAll("[data-enquire]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const topic = decodeURIComponent(btn.dataset.enquire);
+            const msg = `Hi ${cfg.founder.name}, I'm interested in learning more about *${topic}* through ${cfg.brand.name}. Please share options and details.`;
+            window.openWhatsAppLead(msg, topic);
+          });
+        });
+        grid.classList.remove("switching");
+      }, 140);
+    }
+
+    const tabs = tabGroup.querySelectorAll(".seg-tab");
+    tabs.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        tabs.forEach((t) => t.classList.remove("active"));
+        btn.classList.add("active");
+        positionIndicator(tabGroup);
+        render(btn.dataset.solTab);
+      });
+    });
+
+    render("mutualFunds");
+    requestAnimationFrame(() => positionIndicator(tabGroup));
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(() => positionIndicator(tabGroup));
+    }
+    window.addEventListener("resize", () => positionIndicator(tabGroup));
+  }
+
+  function initCalculatorTabs() {
+    const tabGroup = document.getElementById("calc-tabs");
+    if (!tabGroup) return;
+    const tabs = tabGroup.querySelectorAll(".seg-tab");
+    const panels = document.querySelectorAll(".calc-panel");
+
+    tabs.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = btn.dataset.calcTab;
+        tabs.forEach((t) => {
+          t.classList.remove("active");
+          t.setAttribute("aria-selected", "false");
+        });
+        btn.classList.add("active");
+        btn.setAttribute("aria-selected", "true");
+        panels.forEach((p) => p.classList.toggle("active", p.id === "panel-" + target));
+        positionIndicator(tabGroup);
+      });
+    });
+
+    requestAnimationFrame(() => positionIndicator(tabGroup));
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(() => positionIndicator(tabGroup));
+    }
+    window.addEventListener("resize", () => positionIndicator(tabGroup));
+  }
+
+  function initLocations() {
+    const host = document.getElementById("cities-grid");
+    if (!host) return;
+    host.innerHTML = cfg.locations
+      .map(
+        (loc, idx) => `
+      <article class="city-card reveal ${idx > 0 ? "reveal-delay-" + idx : ""}">
+        <div class="city-head">
+          <div>
+            <h3>${loc.name}</h3>
+            <div class="city-region">${loc.region}</div>
+          </div>
+          <span class="eyebrow ${idx === 1 ? "eyebrow-indigo" : "eyebrow-slate"}">${loc.badge}</span>
+        </div>
+        <p>${loc.description}</p>
+        <div class="city-tags">
+          ${loc.focus.map((f) => `<span class="city-tag">${f}</span>`).join("")}
+        </div>
+        <div class="city-addr">${ICONS.pin}<span>${loc.address}</span></div>
+      </article>`
+      )
+      .join("");
+  }
+
+  function initFaqs() {
+    const host = document.getElementById("faq-list");
+    if (!host) return;
+    host.innerHTML = cfg.faqs
+      .map(
+        (item, i) => `
+      <article class="faq-item ${i === 0 ? "open" : ""}">
+        <button type="button" class="faq-btn" aria-expanded="${i === 0}">
+          <span>${item.q}</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer-wrap">
+          <div class="faq-answer-inner">
+            <p class="faq-answer">${item.a}</p>
+          </div>
+        </div>
+      </article>`
+      )
+      .join("");
+
+    host.querySelectorAll(".faq-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const parent = btn.closest(".faq-item");
+        const isOpen = parent.classList.contains("open");
+        host.querySelectorAll(".faq-item").forEach((el) => {
+          el.classList.remove("open");
+          el.querySelector(".faq-btn").setAttribute("aria-expanded", "false");
+        });
+        if (!isOpen) {
+          parent.classList.add("open");
+          btn.setAttribute("aria-expanded", "true");
+        }
+      });
+    });
+  }
+
+  function initDirectoryModal() {
+    const overlay = document.getElementById("dir-modal");
+    const openBtns = document.querySelectorAll("[data-open-directory]");
+    const closeBtn = document.getElementById("dir-close");
+    const searchEl = document.getElementById("dir-search");
+    const filterBtns = document.querySelectorAll("[data-dir-filter]");
+    const grid = document.getElementById("dir-grid");
+    if (!overlay || !grid) return;
+
+    let filter = "all";
+    const allPartners = [
+      ...cfg.partners.amcs.map((x) => ({ ...x, kind: "amc" })),
+      ...cfg.partners.lifeInsurers.map((x) => ({ ...x, kind: "life" })),
+      ...cfg.partners.healthGeneralInsurers.map((x) => ({ ...x, kind: "general" }))
+    ];
+
+    function renderDir() {
+      const q = (searchEl.value || "").trim().toLowerCase();
+      const rows = allPartners.filter((item) => {
+        const okFilter =
+          filter === "all" ||
+          (filter === "amc" && item.kind === "amc") ||
+          (filter === "life" && item.kind === "life") ||
+          (filter === "general" && item.kind === "general");
+        const okQ = !q || item.name.toLowerCase().includes(q) || item.tag.toLowerCase().includes(q) || item.category.toLowerCase().includes(q);
+        return okFilter && okQ;
+      });
+      if (!rows.length) {
+        grid.innerHTML = `<p style="grid-column:1/-1;color:#64748b;text-align:center;padding:24px 0;">No matches found. Message us on WhatsApp — we cover additional AMCs &amp; insurers too.</p>`;
+        return;
+      }
+      grid.innerHTML = rows
+        .map(
+          (r) => `
+        <div class="dir-item">
+          <strong>${r.name}</strong>
+          <span>${r.tag}</span>
+          <span class="dir-badge ${r.kind !== "amc" ? "ins" : ""}">${r.category}</span>
+        </div>`
+        )
+        .join("");
+    }
+
+    function open() {
+      overlay.classList.add("open");
+      document.body.style.overflow = "hidden";
+      renderDir();
+    }
+    function close() {
+      overlay.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    openBtns.forEach((b) => b.addEventListener("click", open));
+    closeBtn.addEventListener("click", close);
+    overlay.addEventListener("click", (e) => {
+      if (e.target === overlay) close();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && overlay.classList.contains("open")) close();
+    });
+    searchEl.addEventListener("input", renderDir);
+    filterBtns.forEach((b) => {
+      b.addEventListener("click", () => {
+        filterBtns.forEach((x) => x.classList.remove("active"));
+        b.classList.add("active");
+        filter = b.dataset.dirFilter;
+        renderDir();
+      });
+    });
+  }
+
+  function initLeadPreviewModal() {
+    const overlay = document.getElementById("lead-preview-modal");
+    const closeBtn = document.getElementById("lp-close");
+    const msgBox = document.getElementById("lp-msg-box");
+    const titleEl = document.getElementById("lp-source-title");
+    const copyBtn = document.getElementById("lp-copy-btn");
+    const openWaBtn = document.getElementById("lp-open-wa");
+    if (!overlay) return;
+
+    function close() {
+      overlay.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    window.showLeadPreviewModal = function (message, waUrl, sourceLabel) {
+      titleEl.textContent = `WhatsApp Message · ${sourceLabel}`;
+      msgBox.textContent = message;
+      openWaBtn.href = waUrl;
+      overlay.classList.add("open");
+      document.body.style.overflow = "hidden";
+    };
+
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(msgBox.textContent);
+        showToast("Message copied to clipboard!");
+      } catch {
+        showToast("Select and copy the message above.");
+      }
+    });
+
+    closeBtn.addEventListener("click", close);
+    overlay.addEventListener("click", (e) => {
+      if (e.target === overlay) close();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && overlay.classList.contains("open")) close();
+    });
+  }
+
+  function initConsultationForm() {
+    const form = document.getElementById("lead-form");
+    if (!form) return;
+
+    const err = document.getElementById("form-error");
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      err.classList.remove("show");
+
+      const name = form.name.value.trim();
+      const phone = form.phone.value.replace(/[^\d]/g, "");
+      const city = form.city.value;
+      const notes = form.notes.value.trim();
+      const interests = Array.from(form.querySelectorAll("input[name='interest']:checked")).map((c) => c.value);
+
+      if (!name) {
+        err.textContent = "Please enter your name.";
+        err.classList.add("show");
+        form.name.focus();
+        return;
+      }
+      if (phone.length < 10) {
+        err.textContent = "Please enter a valid 10-digit mobile number.";
+        err.classList.add("show");
+        form.phone.focus();
+        return;
+      }
+
+      const interestLine = interests.length ? interests.join(", ") : "Mutual Funds & Insurance";
+      const msg =
+        `Hi ${cfg.founder.name}, I'd like to book a free consultation with ${cfg.brand.name}.\n` +
+        `• Name: ${name}\n` +
+        `• Phone: ${phone}\n` +
+        `• City: ${city}\n` +
+        `• Interested in: ${interestLine}` +
+        (notes ? `\n• Note: ${notes}` : "");
+
+      window.openWhatsAppLead(msg, "Consultation Request");
+    });
+  }
+
+  function initMobileDrawer() {
+    const drawer = document.getElementById("mobile-drawer");
+    const openBtn = document.getElementById("menu-toggle");
+    const closeBtn = document.getElementById("drawer-close");
+    const backdrop = document.getElementById("drawer-backdrop");
+    if (!drawer || !openBtn) return;
+
+    const close = () => {
+      drawer.classList.remove("open");
+      document.body.style.overflow = "";
+    };
+    const open = () => {
+      drawer.classList.add("open");
+      document.body.style.overflow = "hidden";
+    };
+
+    openBtn.addEventListener("click", open);
+    closeBtn.addEventListener("click", close);
+    backdrop.addEventListener("click", close);
+    drawer.querySelectorAll("a, [data-wa-quick]").forEach((el) => el.addEventListener("click", close));
+  }
+
+  function initQuickWaButtons() {
+    document.querySelectorAll("[data-wa-quick]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const msg = `Hi ${cfg.founder.name}, I found ${cfg.brand.name} online and would like to discuss Mutual Funds / Insurance options.`;
+        window.openWhatsAppLead(msg, "Quick Chat");
+      });
+    });
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    hydrateBrand();
+    initLocations();
+    initMarquees();
+    initSolutionsExplorer();
+    initCalculatorTabs();
+    initFaqs();
+    initDirectoryModal();
+    initLeadPreviewModal();
+    initConsultationForm();
+    initMobileDrawer();
+    initQuickWaButtons();
+    initScrollChrome();
+    initRevealAndCounters();
+  });
+})();
+
+</script>
 </body>
 </html>
